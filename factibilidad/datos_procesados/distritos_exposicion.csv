@@ -1,0 +1,1834 @@
+ubigeo_base,departamento,grupo,sub_control,vecino,n_yac_oro_pre2014,n_mina_proyecto_pre2014,region_natural
+010101,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010102,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010103,01,solo_prospectos,,FALSE,1,0,sierra
+010104,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010105,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010106,01,solo_prospectos,,FALSE,2,0,sierra
+010107,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010108,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010109,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+010110,01,solo_prospectos,,FALSE,1,0,sierra
+010111,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010112,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010113,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+010114,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010115,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+010116,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010117,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010118,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010119,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010120,01,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+010121,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010201,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+010202,01,solo_prospectos,,FALSE,1,0,selva
+010203,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+010204,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010205,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+010206,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+010301,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010302,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010303,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010304,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010305,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010306,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010307,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010308,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010309,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010310,01,sin_oro,Solo con otros metales,FALSE,0,0,selva
+010311,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010312,01,sin_oro,Solo con otros metales,TRUE,0,0,selva
+010401,01,solo_prospectos,,FALSE,2,0,selva
+010402,01,sin_oro,Con oro como elemento secundario,TRUE,0,0,selva
+010403,01,solo_prospectos,,FALSE,2,0,selva
+010501,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010502,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010503,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+010504,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010505,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010506,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010507,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010508,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010509,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010510,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010511,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+010512,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010513,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010514,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010515,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010516,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010517,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+010518,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010519,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+010520,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010521,01,solo_prospectos,,FALSE,1,0,sierra
+010522,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010523,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+010601,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010602,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+010603,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010604,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010605,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+010606,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010607,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010608,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010609,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+010610,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+010611,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010612,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010701,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+010702,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+010703,01,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+010704,01,solo_prospectos,,FALSE,1,0,selva
+010705,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010706,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+010707,01,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+020101,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+020102,02,sin_oro,Con oro como elemento secundario,FALSE,0,0,sierra
+020103,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020104,02,sin_oro,Solo con otros metales,FALSE,0,0,
+020105,02,oro_desde_2014,,FALSE,0,0,sierra
+020106,02,oro_desde_2014,,FALSE,0,0,sierra
+020107,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+020108,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020109,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+020110,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020111,02,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+020112,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020201,02,mina_proyecto,,FALSE,1,1,sierra
+020202,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+020203,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+020204,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+020205,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+020301,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020302,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020303,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+020304,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020305,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020306,02,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+020401,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020402,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020501,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020502,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+020503,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+020504,02,sin_oro,Con oro como elemento secundario,FALSE,0,0,sierra
+020505,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+020506,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+020507,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+020508,02,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+020509,02,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+020510,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+020511,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020512,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020513,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+020514,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+020515,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+020601,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020602,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020603,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020604,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020605,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020606,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020607,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+020608,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+020609,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020610,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+020611,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020701,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020702,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020703,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+020801,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+020802,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+020803,02,oro_desde_2014,,FALSE,0,0,
+020804,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+020901,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+020902,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+020903,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+020904,02,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+020905,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+020906,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+020907,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+021001,02,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+021002,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021003,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021004,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021005,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021006,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+021007,02,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+021008,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021009,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+021010,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+021011,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021012,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021013,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+021014,02,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+021015,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021016,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+021101,02,oro_desde_2014,,FALSE,0,0,costa
+021102,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021103,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+021104,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021105,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021201,02,oro_desde_2014,,TRUE,0,0,sierra
+021202,02,sin_oro,Solo con otros metales,TRUE,0,0,
+021203,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021204,02,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+021205,02,solo_prospectos,,FALSE,1,0,sierra
+021206,02,solo_prospectos,,FALSE,1,0,sierra
+021207,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021208,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021209,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021210,02,sin_oro,Solo con otros metales,TRUE,0,0,
+021301,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021302,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021303,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021304,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+021305,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+021306,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+021307,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021308,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021401,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021402,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021403,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021404,02,sin_oro,Solo con otros metales,FALSE,0,0,
+021405,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+021406,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021407,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021408,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+021409,02,oro_desde_2014,,FALSE,0,0,sierra
+021410,02,sin_oro,Solo con otros metales,FALSE,0,0,
+021501,02,solo_prospectos,,FALSE,3,0,sierra
+021502,02,solo_prospectos,,FALSE,2,0,sierra
+021503,02,solo_prospectos,,FALSE,1,0,sierra
+021504,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+021505,02,solo_prospectos,,FALSE,3,0,sierra
+021506,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+021507,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021508,02,mina_proyecto,,FALSE,4,1,sierra
+021509,02,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+021510,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+021511,02,solo_prospectos,,FALSE,1,0,sierra
+021601,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021602,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021603,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021604,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021701,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021702,02,oro_desde_2014,,TRUE,0,0,sierra
+021703,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021704,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+021705,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021706,02,solo_prospectos,,FALSE,1,0,
+021707,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021708,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021709,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021710,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+021801,02,solo_prospectos,,FALSE,1,0,costa
+021802,02,solo_prospectos,,FALSE,1,0,sierra
+021803,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+021804,02,solo_prospectos,,FALSE,1,0,sierra
+021805,02,solo_prospectos,,FALSE,1,0,costa
+021806,02,oro_desde_2014,,TRUE,0,0,costa
+021807,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+021808,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+021809,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+021901,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021902,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+021903,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+021904,02,oro_desde_2014,,TRUE,0,0,
+021905,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+021906,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021907,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+021908,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+021909,02,solo_prospectos,,FALSE,1,0,sierra
+021910,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+022001,02,oro_desde_2014,,FALSE,0,0,sierra
+022002,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+022003,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+022004,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+022005,02,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+022006,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+022007,02,oro_desde_2014,,FALSE,0,0,
+022008,02,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030101,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030102,03,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+030103,03,solo_prospectos,,FALSE,2,0,sierra
+030104,03,oro_desde_2014,,TRUE,0,0,sierra
+030105,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030106,03,oro_desde_2014,,TRUE,0,0,sierra
+030107,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030108,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030109,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030201,03,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+030202,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030203,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030204,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030205,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030206,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030207,03,solo_prospectos,,FALSE,1,0,sierra
+030208,03,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+030209,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030210,03,mina_proyecto,,FALSE,2,1,sierra
+030211,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030212,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030213,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030214,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030215,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030216,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030217,03,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+030218,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030219,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030301,03,solo_prospectos,,FALSE,1,0,sierra
+030302,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030303,03,oro_desde_2014,,TRUE,0,0,sierra
+030304,03,solo_prospectos,,FALSE,1,0,sierra
+030305,03,mina_proyecto,,FALSE,1,1,sierra
+030306,03,mina_proyecto,,FALSE,5,4,sierra
+030307,03,mina_proyecto,,FALSE,1,1,sierra
+030401,03,solo_prospectos,,FALSE,2,0,sierra
+030402,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030403,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030404,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030405,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030406,03,solo_prospectos,,FALSE,1,0,sierra
+030407,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030408,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+030409,03,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+030410,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030411,03,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+030412,03,oro_desde_2014,,TRUE,0,0,
+030413,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+030414,03,solo_prospectos,,FALSE,2,0,sierra
+030415,03,solo_prospectos,,FALSE,1,0,sierra
+030416,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030417,03,mina_proyecto,,FALSE,3,1,sierra
+030501,03,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+030502,03,solo_prospectos,,FALSE,1,0,sierra
+030503,03,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+030504,03,mina_proyecto,,FALSE,3,1,sierra
+030505,03,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+030506,03,solo_prospectos,,FALSE,1,0,sierra
+030601,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030602,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030603,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030604,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030605,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030606,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030607,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030608,03,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+030701,03,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+030702,03,mina_proyecto,,FALSE,4,2,sierra
+030703,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030704,03,oro_desde_2014,,TRUE,0,0,
+030705,03,solo_prospectos,,FALSE,1,0,
+030706,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030707,03,mina_proyecto,,FALSE,4,1,sierra
+030708,03,solo_prospectos,,FALSE,4,0,sierra
+030709,03,sin_oro,Solo con otros metales,TRUE,0,0,
+030710,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+030711,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030712,03,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+030713,03,oro_desde_2014,,TRUE,0,0,sierra
+030714,03,solo_prospectos,,FALSE,1,0,
+040101,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040102,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040103,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040104,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040105,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040106,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040107,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040108,04,mina_proyecto,,FALSE,1,1,costa
+040109,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040110,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040111,04,solo_prospectos,,FALSE,1,0,sierra
+040112,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040113,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040114,04,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+040115,04,solo_prospectos,,FALSE,1,0,sierra
+040116,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040117,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040118,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+040119,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040120,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+040121,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+040122,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040123,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040124,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040125,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+040126,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040127,04,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+040128,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040129,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040201,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+040202,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+040203,04,mina_proyecto,,FALSE,3,3,costa
+040204,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+040205,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+040206,04,solo_prospectos,,FALSE,3,0,costa
+040207,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+040208,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+040301,04,mina_proyecto,,FALSE,2,1,sierra
+040302,04,solo_prospectos,,FALSE,1,0,costa
+040303,04,mina_proyecto,,FALSE,3,3,costa
+040304,04,mina_proyecto,,FALSE,3,1,
+040305,04,mina_proyecto,,FALSE,3,3,costa
+040306,04,mina_proyecto,,FALSE,6,4,sierra
+040307,04,sin_oro,Con oro como elemento secundario,TRUE,0,0,costa
+040308,04,mina_proyecto,,FALSE,8,5,costa
+040309,04,mina_proyecto,,FALSE,7,2,sierra
+040310,04,solo_prospectos,,FALSE,3,0,
+040311,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+040312,04,mina_proyecto,,FALSE,3,1,costa
+040313,04,solo_prospectos,,FALSE,1,0,costa
+040401,04,oro_desde_2014,,TRUE,0,0,sierra
+040402,04,oro_desde_2014,,TRUE,0,0,sierra
+040403,04,solo_prospectos,,FALSE,2,0,sierra
+040404,04,mina_proyecto,,FALSE,5,2,sierra
+040405,04,mina_proyecto,,FALSE,4,4,
+040406,04,mina_proyecto,,FALSE,6,3,sierra
+040407,04,oro_desde_2014,,TRUE,0,0,sierra
+040408,04,solo_prospectos,,FALSE,1,0,sierra
+040409,04,mina_proyecto,,FALSE,1,1,sierra
+040410,04,solo_prospectos,,FALSE,1,0,sierra
+040411,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+040412,04,mina_proyecto,,FALSE,1,1,
+040413,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+040414,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040501,04,mina_proyecto,,FALSE,1,1,sierra
+040502,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040503,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040504,04,oro_desde_2014,,TRUE,0,0,sierra
+040505,04,mina_proyecto,,FALSE,2,2,sierra
+040506,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040507,04,solo_prospectos,,FALSE,1,0,sierra
+040508,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040509,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040510,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040511,04,mina_proyecto,,FALSE,4,1,sierra
+040512,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040513,04,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+040514,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+040515,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040516,04,oro_desde_2014,,TRUE,0,0,sierra
+040517,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040518,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+040519,04,oro_desde_2014,,TRUE,0,0,sierra
+040520,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040601,04,solo_prospectos,,FALSE,1,0,
+040602,04,mina_proyecto,,FALSE,8,5,sierra
+040603,04,mina_proyecto,,FALSE,3,2,sierra
+040604,04,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+040605,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040606,04,mina_proyecto,,FALSE,9,7,sierra
+040607,04,mina_proyecto,,FALSE,1,1,
+040608,04,mina_proyecto,,FALSE,4,2,sierra
+040701,04,sin_oro,Solo con otros metales,TRUE,0,0,costa
+040702,04,sin_oro,Solo con otros metales,TRUE,0,0,costa
+040703,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+040704,04,solo_prospectos,,FALSE,1,0,costa
+040705,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+040706,04,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+040801,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040802,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040803,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+040804,04,mina_proyecto,,FALSE,3,2,sierra
+040805,04,solo_prospectos,,FALSE,4,0,sierra
+040806,04,mina_proyecto,,FALSE,5,1,sierra
+040807,04,mina_proyecto,,FALSE,1,1,sierra
+040808,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+040809,04,mina_proyecto,,FALSE,2,1,sierra
+040810,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+040811,04,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050101,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050102,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050103,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050104,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050105,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050106,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050107,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050108,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050109,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050110,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050111,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050112,05,oro_desde_2014,,FALSE,0,0,sierra
+050113,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050114,05,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+050115,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050201,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050202,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050203,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050204,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+050205,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050206,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050301,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050302,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050303,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050304,05,oro_desde_2014,,FALSE,0,0,sierra
+050401,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050402,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050403,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050404,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050405,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050406,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050407,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+050408,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+050501,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050502,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050503,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+050504,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050505,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050506,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050507,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+050508,05,solo_prospectos,,FALSE,1,0,sierra
+050601,05,mina_proyecto,,FALSE,7,6,sierra
+050602,05,mina_proyecto,,FALSE,1,1,sierra
+050603,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050604,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050605,05,mina_proyecto,,FALSE,1,1,sierra
+050606,05,solo_prospectos,,FALSE,1,0,sierra
+050607,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050608,05,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+050609,05,mina_proyecto,,FALSE,1,1,sierra
+050610,05,solo_prospectos,,FALSE,3,0,sierra
+050611,05,solo_prospectos,,FALSE,1,0,sierra
+050612,05,mina_proyecto,,FALSE,7,5,sierra
+050613,05,mina_proyecto,,FALSE,5,3,sierra
+050614,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+050615,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050616,05,solo_prospectos,,FALSE,1,0,sierra
+050617,05,mina_proyecto,,FALSE,4,3,sierra
+050618,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+050619,05,mina_proyecto,,FALSE,5,1,sierra
+050620,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+050621,05,mina_proyecto,,FALSE,9,1,
+050701,05,oro_desde_2014,,TRUE,0,0,sierra
+050702,05,oro_desde_2014,,TRUE,0,0,sierra
+050703,05,mina_proyecto,,FALSE,1,1,
+050704,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+050705,05,mina_proyecto,,FALSE,3,1,sierra
+050706,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050707,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+050708,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050801,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050802,05,solo_prospectos,,FALSE,1,0,
+050803,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050804,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050805,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050806,05,solo_prospectos,,FALSE,2,0,sierra
+050807,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+050808,05,mina_proyecto,,FALSE,1,1,
+050809,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+050810,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+050901,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050902,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+050903,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050904,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+050905,05,mina_proyecto,,FALSE,1,1,
+050906,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050907,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+050908,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+050909,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+050910,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+050911,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+051001,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+051002,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+051003,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+051004,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+051005,05,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+051006,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+051007,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+051008,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+051009,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+051010,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+051011,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+051012,05,oro_desde_2014,,FALSE,0,0,sierra
+051101,05,mina_proyecto,,FALSE,1,1,sierra
+051102,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+051103,05,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+051104,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+051105,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+051106,05,mina_proyecto,,FALSE,2,1,sierra
+051107,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+051108,05,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060101,06,mina_proyecto,,FALSE,5,4,sierra
+060102,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060103,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060104,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060105,06,mina_proyecto,,FALSE,1,1,sierra
+060106,06,oro_desde_2014,,TRUE,0,0,sierra
+060107,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060108,06,mina_proyecto,,FALSE,4,4,sierra
+060109,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+060110,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+060111,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060112,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+060201,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060202,06,oro_desde_2014,,TRUE,0,0,sierra
+060203,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060204,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060301,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060302,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060303,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060304,06,solo_prospectos,,FALSE,1,0,sierra
+060305,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+060306,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+060307,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060308,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060309,06,solo_prospectos,,FALSE,1,0,sierra
+060310,06,solo_prospectos,,FALSE,1,0,sierra
+060311,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060312,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060401,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060402,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060403,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060404,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060405,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+060406,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+060407,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+060408,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060409,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060410,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060411,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060412,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+060413,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060414,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+060415,06,oro_desde_2014,,FALSE,0,0,sierra
+060416,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060417,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060418,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+060419,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060501,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060502,06,solo_prospectos,,FALSE,1,0,sierra
+060503,06,solo_prospectos,,FALSE,1,0,
+060504,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060505,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+060506,06,solo_prospectos,,FALSE,1,0,
+060507,06,solo_prospectos,,FALSE,2,0,sierra
+060508,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+060601,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060602,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060603,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+060604,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+060605,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+060606,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+060607,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+060608,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060609,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+060610,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060611,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+060612,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060613,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+060614,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+060615,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+060701,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+060702,06,oro_desde_2014,,FALSE,0,0,sierra
+060703,06,oro_desde_2014,,TRUE,0,0,sierra
+060801,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+060802,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+060803,06,oro_desde_2014,,TRUE,0,0,selva
+060804,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+060805,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+060806,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+060807,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+060808,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+060809,06,mina_proyecto,,FALSE,1,1,
+060810,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+060811,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+060812,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+060901,06,solo_prospectos,,FALSE,1,0,selva
+060902,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+060903,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+060904,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+060905,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+060906,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+060907,06,oro_desde_2014,,TRUE,0,0,selva
+061001,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+061002,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+061003,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+061004,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+061005,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+061006,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+061007,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+061101,06,solo_prospectos,,FALSE,1,0,sierra
+061102,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+061103,06,oro_desde_2014,,TRUE,0,0,sierra
+061104,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+061105,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+061106,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+061107,06,oro_desde_2014,,TRUE,0,0,sierra
+061108,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+061109,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+061110,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+061111,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+061112,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+061113,06,solo_prospectos,,FALSE,1,0,sierra
+061201,06,solo_prospectos,,FALSE,1,0,sierra
+061202,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+061203,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+061204,06,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+061301,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+061302,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+061303,06,oro_desde_2014,,FALSE,0,0,sierra
+061304,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+061305,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+061306,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+061307,06,oro_desde_2014,,FALSE,0,0,sierra
+061308,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+061309,06,oro_desde_2014,,FALSE,0,0,sierra
+061310,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+061311,06,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+070101,07,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+070102,07,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+070103,07,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+070104,07,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+070105,07,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+070106,07,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+080101,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080102,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+080103,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080104,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080105,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080106,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080107,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080108,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080201,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080202,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080203,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080204,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+080205,08,solo_prospectos,,FALSE,1,0,sierra
+080206,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080207,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+080301,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080302,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080303,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+080304,08,sin_oro,Con oro como elemento secundario,TRUE,0,0,
+080305,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080306,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080307,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080308,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080309,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+080401,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080402,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+080403,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080404,08,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+080405,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080406,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080407,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080408,08,mina_proyecto,,FALSE,2,1,selva
+080501,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080502,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080503,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080504,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+080505,08,mina_proyecto,,FALSE,1,1,sierra
+080506,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+080507,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+080508,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+080601,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080602,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080603,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080604,08,solo_prospectos,,FALSE,3,0,sierra
+080605,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080606,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080607,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+080608,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+080701,08,mina_proyecto,,FALSE,3,2,sierra
+080702,08,oro_desde_2014,,TRUE,0,0,sierra
+080703,08,solo_prospectos,,FALSE,4,0,sierra
+080704,08,solo_prospectos,,FALSE,3,0,sierra
+080705,08,solo_prospectos,,FALSE,1,0,sierra
+080706,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080707,08,oro_desde_2014,,TRUE,0,0,sierra
+080708,08,solo_prospectos,,FALSE,2,0,sierra
+080801,08,mina_proyecto,,FALSE,1,1,sierra
+080802,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080803,08,solo_prospectos,,FALSE,3,0,sierra
+080804,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+080805,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080806,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080807,08,oro_desde_2014,,TRUE,0,0,sierra
+080808,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080901,08,solo_prospectos,,FALSE,1,0,selva
+080902,08,solo_prospectos,,FALSE,1,0,selva
+080903,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+080904,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+080905,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+080906,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+080907,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+080908,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+080909,08,solo_prospectos,,FALSE,5,0,sierra
+080910,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+081001,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+081002,08,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+081003,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+081004,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+081005,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+081006,08,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+081007,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+081008,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+081009,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+081101,08,oro_desde_2014,,TRUE,0,0,sierra
+081102,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+081103,08,solo_prospectos,,FALSE,4,0,sierra
+081104,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+081105,08,solo_prospectos,,FALSE,1,0,sierra
+081106,08,mina_proyecto,,FALSE,6,2,selva
+081201,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+081202,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+081203,08,solo_prospectos,,FALSE,12,0,selva
+081204,08,solo_prospectos,,FALSE,1,0,
+081205,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+081206,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+081207,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+081208,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+081209,08,solo_prospectos,,FALSE,3,0,sierra
+081210,08,solo_prospectos,,FALSE,9,0,sierra
+081211,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+081212,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+081301,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+081302,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+081303,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+081304,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+081305,08,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+081306,08,solo_prospectos,,FALSE,1,0,sierra
+081307,08,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+090101,09,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+090102,09,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+090103,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090104,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090105,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090106,09,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+090107,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090108,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090109,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+090110,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090111,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090112,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090113,09,oro_desde_2014,,TRUE,0,0,sierra
+090114,09,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+090115,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+090116,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090117,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090118,09,solo_prospectos,,FALSE,1,0,sierra
+090119,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090201,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090202,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090203,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090204,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090205,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090206,09,solo_prospectos,,FALSE,1,0,sierra
+090207,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090208,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090301,09,solo_prospectos,,FALSE,1,0,sierra
+090302,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090303,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090304,09,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+090305,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090306,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090307,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+090308,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090309,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090310,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090311,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090312,09,mina_proyecto,,FALSE,1,1,sierra
+090401,09,oro_desde_2014,,TRUE,0,0,sierra
+090402,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090403,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+090404,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090405,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+090406,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090407,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090408,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+090409,09,oro_desde_2014,,FALSE,0,0,sierra
+090410,09,sin_oro,Solo con otros metales,FALSE,0,0,
+090411,09,oro_desde_2014,,FALSE,0,0,sierra
+090412,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090413,09,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+090501,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090502,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090503,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090504,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090505,09,solo_prospectos,,FALSE,1,0,sierra
+090506,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090507,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090508,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090509,09,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+090510,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090601,09,solo_prospectos,,FALSE,1,0,sierra
+090602,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090603,09,mina_proyecto,,FALSE,1,1,sierra
+090604,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090605,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090606,09,solo_prospectos,,FALSE,1,0,sierra
+090607,09,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+090608,09,oro_desde_2014,,TRUE,0,0,sierra
+090609,09,solo_prospectos,,FALSE,1,0,sierra
+090610,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090611,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090612,09,solo_prospectos,,FALSE,1,0,
+090613,09,oro_desde_2014,,TRUE,0,0,sierra
+090614,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+090615,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+090616,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090701,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090702,09,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+090703,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090704,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090705,09,solo_prospectos,,FALSE,3,0,sierra
+090706,09,solo_prospectos,,FALSE,1,0,sierra
+090707,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090709,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090710,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090711,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090713,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+090714,09,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+090715,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090716,09,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+090717,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+090718,09,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100101,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100102,10,mina_proyecto,,FALSE,2,2,sierra
+100103,10,oro_desde_2014,,TRUE,0,0,sierra
+100104,10,mina_proyecto,,FALSE,1,1,sierra
+100105,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100106,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100107,10,mina_proyecto,,FALSE,1,1,sierra
+100108,10,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+100109,10,mina_proyecto,,FALSE,2,2,sierra
+100110,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100111,10,mina_proyecto,,FALSE,1,1,sierra
+100201,10,mina_proyecto,,FALSE,8,8,sierra
+100202,10,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+100203,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100204,10,mina_proyecto,,FALSE,2,2,sierra
+100205,10,mina_proyecto,,FALSE,1,1,sierra
+100206,10,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+100207,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100208,10,mina_proyecto,,FALSE,2,2,sierra
+100301,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100307,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100311,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100313,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100316,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100317,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100321,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+100322,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100323,10,solo_prospectos,,FALSE,1,0,sierra
+100401,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100402,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100403,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100404,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100501,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100502,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100503,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100504,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100505,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100506,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100507,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100508,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100509,10,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+100510,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100511,10,solo_prospectos,,FALSE,2,0,sierra
+100601,10,solo_prospectos,,FALSE,1,0,selva
+100602,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+100603,10,sin_oro,Con oro como elemento secundario,FALSE,0,0,selva
+100604,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+100605,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+100606,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+100701,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100702,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100703,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100801,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100802,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+100803,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100804,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+100901,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+100902,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+100903,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+100904,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+100905,10,solo_prospectos,,FALSE,1,0,selva
+101001,10,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+101002,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+101003,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+101004,10,solo_prospectos,,FALSE,1,0,sierra
+101005,10,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+101006,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+101007,10,sin_oro,Con oro como elemento secundario,FALSE,0,0,sierra
+101101,10,solo_prospectos,,FALSE,1,0,sierra
+101102,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+101103,10,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+101104,10,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+101105,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+101106,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+101107,10,solo_prospectos,,FALSE,1,0,sierra
+101108,10,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+110101,11,oro_desde_2014,,TRUE,0,0,costa
+110102,11,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+110103,11,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+110104,11,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+110105,11,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+110106,11,mina_proyecto,,FALSE,1,1,costa
+110107,11,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+110108,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110109,11,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+110110,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110111,11,mina_proyecto,,FALSE,1,1,costa
+110112,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110113,11,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+110114,11,mina_proyecto,,FALSE,5,3,costa
+110201,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110202,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110203,11,sin_oro,Con oro como elemento secundario,FALSE,0,0,sierra
+110204,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110205,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110206,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110207,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110208,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+110209,11,sin_oro,Con oro como elemento secundario,FALSE,0,0,sierra
+110210,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110211,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110301,11,mina_proyecto,,FALSE,7,5,costa
+110302,11,mina_proyecto,,FALSE,1,1,costa
+110303,11,mina_proyecto,,FALSE,13,10,costa
+110304,11,oro_desde_2014,,TRUE,0,0,costa
+110305,11,mina_proyecto,,FALSE,3,3,costa
+110401,11,mina_proyecto,,FALSE,3,3,costa
+110402,11,mina_proyecto,,FALSE,2,2,costa
+110403,11,mina_proyecto,,FALSE,5,4,costa
+110404,11,mina_proyecto,,FALSE,1,1,costa
+110405,11,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+110501,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110502,11,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+110503,11,sin_oro,Solo con otros metales,FALSE,0,0,costa
+110504,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110505,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110506,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110507,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+110508,11,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+120101,12,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+120104,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+120105,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120106,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+120107,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120108,12,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+120111,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+120112,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120113,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120114,12,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+120116,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120117,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120119,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120120,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120121,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120122,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120124,12,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+120125,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120126,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120127,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120128,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120129,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120130,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120132,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120133,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120134,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120135,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120136,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120201,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120202,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120203,12,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+120204,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120205,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120206,12,sin_oro,Con oro como elemento secundario,FALSE,0,0,sierra
+120207,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120208,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120209,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120210,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120211,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+120212,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120213,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120214,12,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+120215,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120301,12,sin_oro,Solo con otros metales,TRUE,0,0,selva
+120302,12,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+120303,12,solo_prospectos,,FALSE,1,0,selva
+120304,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+120305,12,sin_oro,Con oro como elemento secundario,TRUE,0,0,selva
+120306,12,sin_oro,Solo con otros metales,TRUE,0,0,
+120401,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120402,12,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+120403,12,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+120404,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120405,12,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+120406,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120407,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120408,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120409,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120410,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+120411,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120412,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120413,12,sin_oro,Solo con otros metales,FALSE,0,0,
+120414,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120415,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120416,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120417,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120418,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+120419,12,sin_oro,Solo con otros metales,FALSE,0,0,selva
+120420,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+120421,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+120422,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120423,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120424,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120425,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+120426,12,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+120427,12,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+120428,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120429,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120430,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120431,12,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+120432,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+120433,12,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+120434,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120501,12,solo_prospectos,,FALSE,1,0,sierra
+120502,12,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+120503,12,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+120504,12,solo_prospectos,,FALSE,3,0,sierra
+120601,12,solo_prospectos,,FALSE,2,0,selva
+120602,12,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+120603,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+120605,12,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+120607,12,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+120608,12,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+120699,12,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+120701,12,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+120702,12,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+120703,12,solo_prospectos,,FALSE,1,0,sierra
+120704,12,solo_prospectos,,FALSE,3,0,sierra
+120705,12,oro_desde_2014,,TRUE,0,0,sierra
+120706,12,oro_desde_2014,,TRUE,0,0,sierra
+120707,12,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+120708,12,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+120709,12,oro_desde_2014,,TRUE,0,0,sierra
+120801,12,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+120802,12,sin_oro,Con oro como elemento secundario,FALSE,0,0,sierra
+120803,12,sin_oro,Con oro como elemento secundario,FALSE,0,0,
+120804,12,solo_prospectos,,FALSE,2,0,sierra
+120805,12,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+120806,12,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+120807,12,solo_prospectos,,FALSE,2,0,sierra
+120808,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120809,12,sin_oro,Con oro como elemento secundario,TRUE,0,0,
+120810,12,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+120901,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120902,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120903,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120904,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120905,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120906,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+120907,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+120908,12,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+120909,12,oro_desde_2014,,TRUE,0,0,sierra
+130101,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130102,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130103,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130104,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130105,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130106,13,oro_desde_2014,,TRUE,0,0,costa
+130107,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130108,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+130109,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130110,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+130111,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130201,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130202,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+130203,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130204,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130205,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130206,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130207,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130208,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+130301,13,solo_prospectos,,FALSE,2,0,sierra
+130302,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+130303,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+130304,13,solo_prospectos,,FALSE,2,0,
+130305,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+130306,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+130401,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130402,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130403,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130501,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+130502,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+130503,13,solo_prospectos,,FALSE,1,0,sierra
+130504,13,solo_prospectos,,FALSE,1,0,sierra
+130601,13,solo_prospectos,,FALSE,4,0,sierra
+130602,13,solo_prospectos,,FALSE,5,0,sierra
+130604,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+130605,13,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+130606,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+130608,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+130610,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+130611,13,oro_desde_2014,,TRUE,0,0,sierra
+130613,13,solo_prospectos,,FALSE,1,0,sierra
+130614,13,solo_prospectos,,FALSE,1,0,sierra
+130701,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+130702,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130703,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130704,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130705,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+130801,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+130802,13,mina_proyecto,,FALSE,8,2,sierra
+130803,13,solo_prospectos,,FALSE,1,0,sierra
+130804,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+130805,13,oro_desde_2014,,TRUE,0,0,
+130806,13,solo_prospectos,,FALSE,1,0,sierra
+130807,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+130808,13,mina_proyecto,,FALSE,11,1,sierra
+130809,13,mina_proyecto,,FALSE,15,4,sierra
+130810,13,solo_prospectos,,FALSE,4,0,
+130811,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+130812,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+130813,13,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+130901,13,mina_proyecto,,FALSE,1,1,sierra
+130902,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+130903,13,solo_prospectos,,FALSE,3,0,sierra
+130904,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+130905,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+130906,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+130907,13,oro_desde_2014,,TRUE,0,0,sierra
+130908,13,solo_prospectos,,FALSE,1,0,sierra
+131001,13,solo_prospectos,,FALSE,3,0,sierra
+131002,13,oro_desde_2014,,TRUE,0,0,sierra
+131003,13,solo_prospectos,,FALSE,1,0,sierra
+131004,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+131005,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+131006,13,solo_prospectos,,FALSE,5,0,sierra
+131007,13,mina_proyecto,,FALSE,1,1,sierra
+131008,13,oro_desde_2014,,TRUE,0,0,
+131101,13,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+131102,13,solo_prospectos,,FALSE,1,0,
+131103,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+131104,13,solo_prospectos,,FALSE,1,0,sierra
+131201,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+131202,13,solo_prospectos,,FALSE,1,0,costa
+131203,13,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+140101,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140102,14,mina_proyecto,,FALSE,1,1,costa
+140103,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140104,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140105,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140106,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140107,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140108,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140109,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140110,14,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+140111,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140112,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140113,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140114,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140115,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140116,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140117,14,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+140118,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140119,14,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+140120,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140201,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140202,14,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+140203,14,mina_proyecto,,FALSE,1,1,sierra
+140204,14,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+140205,14,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+140206,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140301,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140302,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+140303,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140304,14,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+140305,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140306,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140307,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140308,14,sin_oro,Solo con otros metales,FALSE,0,0,costa
+140309,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140310,14,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+140311,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+140312,14,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150101,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150102,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,lima_metropolitana
+150103,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150104,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150105,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150106,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,lima_metropolitana
+150107,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150108,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150109,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150110,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150111,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150112,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150113,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150114,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150115,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150116,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150117,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150118,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150119,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150120,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150121,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150122,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150123,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150124,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150125,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150126,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150127,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+150128,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150129,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150130,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150131,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150132,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150133,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150134,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150135,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150136,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150137,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150138,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150139,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150140,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150141,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150142,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150143,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,lima_metropolitana
+150201,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+150202,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150203,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150204,15,solo_prospectos,,FALSE,2,0,costa
+150205,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+150301,15,oro_desde_2014,,FALSE,0,0,sierra
+150302,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+150303,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+150304,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+150305,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+150401,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150402,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150403,15,solo_prospectos,,FALSE,1,0,sierra
+150404,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150405,15,mina_proyecto,,FALSE,1,1,sierra
+150406,15,solo_prospectos,,FALSE,1,0,sierra
+150407,15,solo_prospectos,,FALSE,1,0,sierra
+150501,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+150502,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+150503,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150504,15,solo_prospectos,,FALSE,1,0,costa
+150505,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150506,15,oro_desde_2014,,FALSE,0,0,costa
+150507,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+150508,15,sin_oro,Solo con otros metales,FALSE,0,0,costa
+150509,15,sin_oro,Con oro como elemento secundario,FALSE,0,0,costa
+150510,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150511,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150512,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+150513,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150514,15,solo_prospectos,,FALSE,1,0,costa
+150515,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150516,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150601,15,solo_prospectos,,FALSE,2,0,costa
+150602,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150603,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150604,15,solo_prospectos,,FALSE,1,0,costa
+150605,15,mina_proyecto,,FALSE,2,1,costa
+150606,15,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+150607,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+150608,15,oro_desde_2014,,TRUE,0,0,
+150609,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+150610,15,sin_oro,Solo con otros metales,TRUE,0,0,
+150611,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150612,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+150701,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150702,15,sin_oro,Solo con otros metales,TRUE,0,0,costa
+150703,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+150704,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150705,15,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+150706,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150707,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+150708,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+150709,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150710,15,solo_prospectos,,FALSE,1,0,sierra
+150711,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150712,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+150713,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+150714,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+150715,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150716,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150717,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150718,15,solo_prospectos,,FALSE,1,0,sierra
+150719,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+150720,15,sin_oro,Solo con otros metales,TRUE,0,0,
+150721,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150722,15,solo_prospectos,,FALSE,1,0,sierra
+150723,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150724,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+150725,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+150726,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+150727,15,solo_prospectos,,FALSE,1,0,sierra
+150728,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150729,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+150730,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+150731,15,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+150732,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+150801,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+150802,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150803,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150804,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150805,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150806,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+150807,15,oro_desde_2014,,TRUE,0,0,sierra
+150808,15,solo_prospectos,,FALSE,1,0,
+150809,15,sin_oro,Solo con otros metales,TRUE,0,0,
+150810,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+150811,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+150812,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+150901,15,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+150902,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+150903,15,sin_oro,Solo con otros metales,TRUE,0,0,
+150904,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+150905,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+150906,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+151001,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+151002,15,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+151003,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+151004,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+151005,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+151006,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+151007,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+151008,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+151009,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+151010,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+151011,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+151012,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+151013,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+151014,15,sin_oro,Solo con otros metales,TRUE,0,0,
+151015,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+151016,15,oro_desde_2014,,FALSE,0,0,
+151017,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+151018,15,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+151019,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+151020,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+151021,15,solo_prospectos,,FALSE,2,0,sierra
+151022,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+151023,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+151024,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+151025,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+151026,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+151027,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+151028,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+151029,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+151030,15,solo_prospectos,,FALSE,1,0,sierra
+151031,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+151032,15,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+151033,15,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+160101,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160102,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160103,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160104,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160105,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160106,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160107,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160108,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160109,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160110,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160112,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160113,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160114,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160201,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160202,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160205,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160206,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160210,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160211,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160301,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160302,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160303,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160304,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160305,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160401,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160402,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160403,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160404,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160501,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160502,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160503,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160504,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160505,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160506,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160507,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160508,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+160509,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160510,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160511,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+160601,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160602,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160603,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160604,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160605,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160606,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160701,16,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+160702,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160703,16,solo_prospectos,,FALSE,3,0,selva
+160704,16,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+160705,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+160706,16,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+170101,17,mina_proyecto,,FALSE,27,7,selva
+170102,17,mina_proyecto,,FALSE,41,13,selva
+170103,17,mina_proyecto,,FALSE,6,2,selva
+170104,17,mina_proyecto,,FALSE,42,11,selva
+170201,17,solo_prospectos,,FALSE,3,0,selva
+170202,17,mina_proyecto,,FALSE,2,2,selva
+170203,17,mina_proyecto,,FALSE,17,8,selva
+170204,17,mina_proyecto,,FALSE,7,2,selva
+170301,17,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+170302,17,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+170303,17,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+180101,18,sin_oro,Solo con otros metales,FALSE,0,0,costa
+180102,18,mina_proyecto,,FALSE,1,1,sierra
+180103,18,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+180104,18,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+180105,18,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+180106,18,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+180201,18,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+180202,18,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+180203,18,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+180204,18,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+180205,18,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+180206,18,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+180207,18,mina_proyecto,,FALSE,1,1,sierra
+180208,18,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+180209,18,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+180210,18,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+180211,18,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+180301,18,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+180302,18,oro_desde_2014,,FALSE,0,0,costa
+180303,18,oro_desde_2014,,FALSE,0,0,costa
+190101,19,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+190102,19,solo_prospectos,,FALSE,2,0,sierra
+190103,19,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+190104,19,solo_prospectos,,FALSE,1,0,sierra
+190105,19,solo_prospectos,,FALSE,4,0,sierra
+190106,19,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+190107,19,solo_prospectos,,FALSE,2,0,sierra
+190108,19,sin_oro,Con oro como elemento secundario,FALSE,0,0,sierra
+190109,19,oro_desde_2014,,TRUE,0,0,sierra
+190110,19,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+190111,19,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+190112,19,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+190113,19,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+190201,19,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+190202,19,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+190203,19,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+190204,19,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+190205,19,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+190206,19,sin_oro,Con oro como elemento secundario,FALSE,0,0,sierra
+190207,19,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+190208,19,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+190301,19,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+190302,19,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+190303,19,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+190304,19,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+190305,19,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+190306,19,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+190307,19,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+200101,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200104,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200105,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200107,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200108,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200109,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200110,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200111,20,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+200114,20,sin_oro,Con oro como elemento secundario,FALSE,0,0,costa
+200201,20,mina_proyecto,,FALSE,1,1,sierra
+200202,20,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+200203,20,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+200204,20,solo_prospectos,,FALSE,1,0,sierra
+200205,20,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+200206,20,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+200207,20,mina_proyecto,,FALSE,1,1,costa
+200208,20,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+200209,20,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+200210,20,mina_proyecto,,FALSE,5,5,costa
+200301,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+200302,20,sin_oro,Solo con otros metales,FALSE,0,0,costa
+200303,20,oro_desde_2014,,TRUE,0,0,sierra
+200304,20,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+200305,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200306,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200307,20,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+200308,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+200401,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200402,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200403,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+200404,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200405,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200406,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200407,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200408,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200409,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200410,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200501,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200502,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200503,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+200504,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200505,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200506,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200507,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200601,20,sin_oro,Solo con otros metales,FALSE,0,0,costa
+200602,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200603,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200604,20,oro_desde_2014,,TRUE,0,0,costa
+200605,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200606,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200607,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200608,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200701,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200702,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200703,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200704,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200705,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200706,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200801,20,sin_oro,Solo con otros metales,FALSE,0,0,costa
+200802,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200803,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200804,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200805,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+200806,20,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+210101,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210102,21,oro_desde_2014,,TRUE,0,0,sierra
+210103,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210104,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210105,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210106,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210107,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210108,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210109,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210110,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+210111,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210112,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210113,21,solo_prospectos,,FALSE,1,0,sierra
+210114,21,solo_prospectos,,FALSE,1,0,sierra
+210115,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210201,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210202,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+210203,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210204,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210205,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210206,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210207,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210208,21,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+210209,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210210,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210211,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210212,21,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+210213,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210214,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210215,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210301,21,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+210302,21,sin_oro,Solo con otros metales,TRUE,0,0,
+210303,21,mina_proyecto,,FALSE,12,1,sierra
+210304,21,mina_proyecto,,FALSE,13,1,sierra
+210305,21,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+210306,21,mina_proyecto,,FALSE,3,2,sierra
+210307,21,mina_proyecto,,FALSE,11,1,sierra
+210308,21,mina_proyecto,,FALSE,3,2,sierra
+210309,21,mina_proyecto,,FALSE,2,1,selva
+210310,21,mina_proyecto,,FALSE,1,1,sierra
+210401,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210402,21,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+210403,21,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+210404,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210405,21,oro_desde_2014,,FALSE,0,0,sierra
+210406,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210407,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210501,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210502,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+210503,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210504,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210505,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210601,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210602,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210603,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210604,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210605,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210606,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210607,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210608,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210701,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210702,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210703,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+210704,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+210705,21,mina_proyecto,,FALSE,2,2,sierra
+210706,21,mina_proyecto,,FALSE,1,1,
+210707,21,oro_desde_2014,,TRUE,0,0,sierra
+210708,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210709,21,sin_oro,Con oro como elemento secundario,TRUE,0,0,sierra
+210710,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+210801,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210802,21,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+210803,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+210804,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210805,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210806,21,mina_proyecto,,FALSE,1,1,sierra
+210807,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210808,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210809,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+210901,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210902,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210903,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+210904,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+211001,21,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+211002,21,mina_proyecto,,FALSE,3,3,sierra
+211003,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+211004,21,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+211005,21,mina_proyecto,,FALSE,1,1,sierra
+211101,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+211102,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+211103,21,sin_oro,Solo con otros metales,FALSE,0,0,sierra
+211104,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+211201,21,mina_proyecto,,FALSE,1,1,sierra
+211202,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+211203,21,solo_prospectos,,FALSE,3,0,sierra
+211204,21,solo_prospectos,,FALSE,1,0,sierra
+211205,21,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+211206,21,oro_desde_2014,,TRUE,0,0,
+211207,21,mina_proyecto,,FALSE,1,1,selva
+211208,21,solo_prospectos,,FALSE,1,0,sierra
+211209,21,mina_proyecto,,FALSE,21,13,selva
+211210,21,mina_proyecto,,FALSE,2,1,selva
+211301,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+211302,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+211303,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+211304,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+211305,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+211306,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+211307,21,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+220101,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220102,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220103,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220104,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220105,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220106,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220201,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220202,22,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+220203,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220204,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220205,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220206,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220301,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220302,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220303,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220304,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220305,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220401,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220402,22,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+220403,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+220404,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220405,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220406,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+220501,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220502,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220503,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220504,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220505,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220506,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220507,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220508,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220509,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+220510,22,sin_oro,Solo con otros metales,FALSE,0,0,selva
+220511,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220601,22,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+220602,22,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+220603,22,solo_prospectos,,FALSE,2,0,selva
+220604,22,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+220605,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220701,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220702,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220703,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220704,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+220705,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220706,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+220707,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220708,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220709,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220710,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220801,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220802,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220803,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220804,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220805,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220806,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220807,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220808,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+220809,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220901,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220902,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+220903,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+220904,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220905,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220906,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220907,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220908,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220909,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220910,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220911,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220912,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220913,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+220914,22,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+221001,22,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+221002,22,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+221003,22,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+221004,22,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+221005,22,solo_prospectos,,FALSE,1,0,selva
+230101,23,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+230102,23,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+230103,23,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+230104,23,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+230105,23,oro_desde_2014,,FALSE,0,0,costa
+230106,23,sin_oro,Solo con otros metales,TRUE,0,0,sierra
+230107,23,solo_prospectos,,FALSE,1,0,sierra
+230108,23,sin_oro,Sin yacimientos registrados,TRUE,0,0,costa
+230109,23,sin_oro,Con oro como elemento secundario,FALSE,0,0,costa
+230110,23,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+230201,23,oro_desde_2014,,TRUE,0,0,sierra
+230202,23,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+230203,23,oro_desde_2014,,FALSE,0,0,sierra
+230204,23,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+230205,23,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+230206,23,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+230301,23,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+230302,23,sin_oro,Con oro como elemento secundario,FALSE,0,0,sierra
+230303,23,sin_oro,Con oro como elemento secundario,FALSE,0,0,costa
+230401,23,oro_desde_2014,,TRUE,0,0,sierra
+230402,23,sin_oro,Con oro como elemento secundario,FALSE,0,0,sierra
+230403,23,sin_oro,Sin yacimientos registrados,TRUE,0,0,sierra
+230404,23,sin_oro,Sin yacimientos registrados,FALSE,0,0,
+230405,23,oro_desde_2014,,FALSE,0,0,
+230406,23,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+230407,23,sin_oro,Sin yacimientos registrados,TRUE,0,0,
+230408,23,sin_oro,Sin yacimientos registrados,FALSE,0,0,sierra
+240101,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+240102,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+240103,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+240104,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+240105,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+240106,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+240201,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+240202,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+240203,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+240301,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+240302,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+240303,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+240304,24,sin_oro,Sin yacimientos registrados,FALSE,0,0,costa
+250101,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+250102,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+250103,25,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+250104,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+250105,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+250106,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+250107,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+250201,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+250202,25,sin_oro,Sin yacimientos registrados,TRUE,0,0,selva
+250203,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+250204,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+250301,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+250302,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+250303,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
+250401,25,sin_oro,Sin yacimientos registrados,FALSE,0,0,selva
