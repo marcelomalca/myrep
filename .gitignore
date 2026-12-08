@@ -34,3 +34,4 @@ libro/*.log
 
 # Factibilidad: microdatos descargados para la exploración
 factibilidad/cache/
+*.toc
