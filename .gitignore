@@ -31,3 +31,6 @@ delincuencia/datos_brutos/**/*.zip
 delincuencia/cache/
 libro/*.tex
 libro/*.log
+
+# Factibilidad: microdatos descargados para la exploración
+factibilidad/cache/

@@ -1,0 +1,725 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-nodecimaldot,es-tabla,es-noshorthands]{babel}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,longtable,multirow,array}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{caption}
+\usepackage{float}
+
+\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{3em}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\renewcommand{\arraystretch}{1.15}
+\captionsetup{font=small,labelfont=bf}
+
+\title{Precio del oro y distritos con yacimientos de oro en el Perú, 2014--2025\\[4pt]
+\large Estrategia de identificación, problemas metodológicos y limitaciones de los datos}
+\author{Documento de trabajo}
+\date{Diciembre de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Este documento propone la estrategia metodológica para estimar el efecto del precio internacional del oro sobre el bienestar, la estructura del mercado laboral y la institucionalidad local en los distritos con yacimientos de oro. Parte del diagnóstico de factibilidad hecho con la ENAHO 2014--2025:
+\begin{itemize}
+\item las cifras distrito por distrito son demasiado imprecisas;
+\item las comparaciones de grupos con microdatos tienen potencia suficiente para efectos moderados;
+\item la amenaza principal es de identificación: el alza del precio coincide con la pandemia de 2020--2021.
+\end{itemize}
+La estrategia preferida combina tres piezas:
+\begin{enumerate}
+\item un diseño de \emph{shift-share} con precios de varios metales, estimado con microdatos, que compara distritos expuestos al oro con distritos expuestos a otros metales;
+\item un diseño espacial dentro de cada distrito o provincia, basado en la distancia de cada centro poblado a minas de oro, en la línea de \citet{aragon2013}, posible porque la ENAHO publica las coordenadas del centro poblado;
+\item datos administrativos para la institucionalidad, porque las preguntas de opinión de la ENAHO solo son un sustituto parcial de la captura.
+\end{enumerate}
+Se detallan los problemas metodológicos, las limitaciones de los datos, los resultados nuevos que puede aportar el módulo 85 de la ENAHO y el análisis de la reasignación sectorial del empleo (enfermedad holandesa).
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+%==============================================================================
+\section{Punto de partida: lo que mostró el diagnóstico de factibilidad}
+%==============================================================================
+
+La base de factibilidad (\texttt{factibilidad/}) clasifica los 1\,833 distritos de 2014 según sus yacimientos de oro registrados en GEOCATMIN:
+\begin{itemize}
+\item 120 con mina o proyecto antes de 2014;
+\item 156 solo con prospectos u ocurrencias antes de 2014;
+\item 82 con oro registrado solo desde 2014;
+\item 1\,475 sin oro.
+\end{itemize}
+A esa clasificación se le cruzan el gasto real per cápita y el sector de los ocupados de la ENAHO 2014--2025. Hay cinco resultados que condicionan todo lo que sigue.
+
+\begin{enumerate}
+\item \textbf{El distrito no puede ser la unidad de medición.}
+  \begin{itemize}
+  \item La mediana es de 14 hogares y 2 conglomerados por distrito-año.
+  \item Cerca del 40\% de los distrito-años tiene un solo conglomerado.
+  \item Solo el 38--40\% tiene un gasto con coeficiente de variación de 15\% o menos.
+  \item En el 55\% de los distrito-años con mina o proyecto ningún ocupado de la muestra trabaja en minería metalífera.
+  \end{itemize}
+\item \textbf{La cobertura de los grupos es buena.} Tienen muestra antes y después de 2020:
+  \begin{itemize}
+  \item 90 de los 120 distritos con mina o proyecto;
+  \item 112 de los 156 con solo prospectos;
+  \item 983 de los 1\,475 sin oro.
+  \end{itemize}
+  Hay conglomerados suficientes para inferencia agrupada por distrito.
+\item \textbf{Hay potencia para efectos moderados.} Con microdatos, efectos fijos de distrito y de departamento $\times$ año, factores de expansión y errores agrupados por distrito, los efectos mínimos detectables (EMD, 80\% de potencia y 5\% de significancia) son:
+  \begin{itemize}
+  \item 6.5--6.8\% del gasto real per cápita;
+  \item 1 a 4 puntos porcentuales (pp) en la participación de los sectores en el empleo (tabla~\ref{tab:emd}).
+  \end{itemize}
+\item \textbf{La muestra de un distrito es casi la misma cada año.} Entre el 80\% y el 99\% de los conglomerados de un distrito se repite del año anterior. La excepción es 2020--2021 (57--69\%).
+\item \textbf{La pandemia contamina el periodo de alza del precio.} La caída del gasto en 2020 y el salto del empleo agropecuario en 2020--2021 son visibles en todos los grupos, con intensidades distintas (figuras~\ref{fig:gasto} y \ref{fig:sectores}). Además, el empleo en minería metalífera de los distritos con mina o proyecto no muestra una tendencia visible de 2014 a 2025.
+\end{enumerate}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{../resultados/g1_gasto_por_grupo.png}
+\caption{Gasto real per cápita por grupo de distritos, con intervalos de 95\% según el diseño muestral. La línea punteada separa 2014--2019 de 2020--2025.}
+\label{fig:gasto}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{../resultados/g3_sectores_por_grupo.png}
+\caption{Sector de la actividad principal de los ocupados por grupo de distritos (\% de los ocupados).}
+\label{fig:sectores}
+\end{figure}
+
+La conclusión es que la restricción que manda no es el tamaño de muestra sino la identificación. Por eso las estrategias de abajo se evalúan sobre todo por cómo enfrentan la coincidencia entre el alza del precio y la pandemia, la exposición no aleatoria y la poca variación temporal del precio.
+
+%==============================================================================
+\section{Preguntas de investigación y parámetros de interés}
+%==============================================================================
+
+Se distinguen tres preguntas, que comparten la variación del precio pero no necesariamente la unidad de análisis:
+
+\begin{description}
+\item[P1. Bienestar.] ¿Un alza del precio del oro eleva el gasto real per cápita (y reduce la pobreza) de los hogares expuestos?
+\item[P2. Estructura laboral.] ¿El alza reasigna empleo hacia la minería y los sectores no transables (construcción, comercio, servicios) y lo aleja de los transables (agricultura, manufactura)? Esta es la versión local de la enfermedad holandesa de \citet{corden1982}.
+\item[P3. Institucionalidad.] ¿El alza deteriora la confianza en las instituciones locales y aumenta la corrupción o la captura del gobierno local, ya sea por la renta fiscal (canon) o por la economía informal o ilegal del oro?
+\end{description}
+
+El parámetro central es la semielasticidad diferencial
+\begin{equation}
+\beta = \frac{\partial\, \mathbb{E}[Y_{it}\mid E_d=1]}{\partial \ln P_t} - \frac{\partial\, \mathbb{E}[Y_{it}\mid E_d=0]}{\partial \ln P_t},
+\end{equation}
+donde $Y_{it}$ es el resultado de la persona u hogar $i$ en el año $t$, $E_d$ la exposición de su distrito (o centro poblado) $d$ y $P_t$ el precio real del oro. Es un efecto local y relativo: los choques que afectan por igual a expuestos y no expuestos (por ejemplo, el efecto del oro en la economía nacional) quedan absorbidos por los efectos fijos de año.
+
+%==============================================================================
+\section{Catálogo de estrategias posibles}
+%==============================================================================
+
+Esta sección revisa las alternativas de forma amplia antes de elegir. La tabla~\ref{tab:catalogo} las resume.
+
+\subsection{E1. Diferencias en diferencias entre grupos de distritos}
+Es la versión corregida de \citet{pecastaing2020}:
+\begin{equation}
+Y_{idt} = \alpha_d + \lambda_{r(d)t} + \beta\, (G_d \times \text{Post}_t) + X_{it}'\gamma + \varepsilon_{idt},
+\label{eq:did}
+\end{equation}
+\begin{itemize}
+\item $G_d$ indica el grupo expuesto (mina o proyecto, o solo prospectos, por separado);
+\item $\text{Post}_t = 1$ desde 2020;
+\item $\lambda_{r(d)t}$ son efectos fijos de departamento $\times$ año;
+\item los errores se agrupan por distrito.
+\end{itemize}
+Es transparente y ya sabemos que tiene potencia. Su debilidad es que $\text{Post}_t$ coincide exactamente con la pandemia.
+
+El estudio de eventos asociado reemplaza $\text{Post}_t$ por indicadores de cada año (2019 como base). Permite ver tendencias previas en 2014--2019, aunque esa prueba tiene poca potencia y no garantiza nada \citep{roth2022}. La sensibilidad de \citet{rambachan2023} permite acotar el efecto ante violaciones moderadas de tendencias paralelas.
+
+\subsection{E2. Intensidad continua: exposición $\times$ precio (\emph{shift-share} de un solo choque)}
+\begin{equation}
+Y_{idt} = \alpha_d + \lambda_{r(d)t} + \beta\, (E_d \times \ln P^{Au}_t) + \varepsilon_{idt}.
+\end{equation}
+\begin{itemize}
+\item $E_d$ puede ser binaria, el número de yacimientos, la presencia de minas o el área geológicamente favorable.
+\item Aprovecha toda la trayectoria del precio, incluida la caída de 2015 y el salto de 2024--2025, y no solo un antes y después.
+\item Es el diseño de \citet{dube2013}, que cruzan precios internacionales con la intensidad previa de cada municipio.
+\end{itemize}
+Con un solo choque común, la identificación descansa por completo en la exogeneidad de $E_d$ \citep{goldsmith2020}. El tamaño de muestra efectivo en la dimensión del choque es la serie de 12 precios anuales, con errores serialmente correlacionados \citep{bertrand2004}.
+
+\subsection{E3. \emph{Shift-share} multimetálico: oro frente a otros metales}
+Es la extensión que considero más prometedora. La capa completa de GEOCATMIN (\texttt{datos/yacimientos.csv}, 2\,782 registros) identifica el elemento principal de cada yacimiento: oro, cobre, plata, zinc, plomo, molibdeno, hierro, estaño. Con la exposición $S_{dk}$ del distrito $d$ a cada metal $k$:
+\begin{equation}
+Y_{idt} = \alpha_d + \lambda_{r(d)t} + \sum_{k} \beta_k\, S_{dk}\, \ln P^{k}_t + \varepsilon_{idt}.
+\label{eq:ssiv}
+\end{equation}
+El contraste de interés es $\beta_{Au}$ frente a $\beta_{Cu}$, $\beta_{Zn}$, etc. Esto equivale a una triple diferencia: precio $\times$ distritos mineros $\times$ metal. Tiene cuatro ventajas.
+
+\begin{enumerate}
+\item \textbf{Neutraliza el choque minero de la pandemia.} La paralización de 2020 y el estatus de actividad esencial afectaron a todos los distritos mineros, cualquiera sea el metal. Comparar distritos de oro con distritos de cobre o zinc elimina ese componente común.
+\item \textbf{Hay más choques.} Los precios de los metales tienen trayectorias distintas: el oro sube con fuerza en 2020 y en 2024--2025, mientras los metales básicos siguen el ciclo industrial. Eso aporta variación que no depende de un solo choque \citep{borusyak2022}.
+\item \textbf{El grupo de control es mucho más comparable.} Los distritos con otros metales comparten geografía (sierra, altura), historia minera y exposición a conflictos. Ya están identificados en el libro como el subgrupo ``solo con otros metales''.
+\item \textbf{Hay placebos naturales.} El efecto del precio del cobre en distritos solo de oro debería ser nulo.
+\end{enumerate}
+
+Hay dos advertencias:
+\begin{itemize}
+\item El oro y la plata están muy correlacionados, así que conviene tratarlos como un bloque de metales preciosos.
+\item La inferencia debe considerar que distritos con composiciones parecidas reciben choques correlacionados \citep{adao2019}.
+\end{itemize}
+
+\subsection{E4. Diseño espacial por distancia a minas (\citealp{aragon2013})}
+\citet{aragon2013} estudian la mina Yanacocha con la ENAHO. Comparan hogares según su distancia a la mina antes y después de que la empresa expandiera sus compras locales, y encuentran aumentos del ingreso real en los hogares cercanos.
+
+Ese diseño es replicable aquí porque el módulo~100 de la ENAHO trae la latitud, la longitud y el código del centro poblado de cada vivienda. Lo verificamos en 2014, 2019 y 2024: la variable no tiene vacíos en esos tres años. La especificación sería:
+\begin{equation}
+Y_{ict} = \alpha_{c} + \lambda_{p(c)t} + \sum_{b} \beta_b\, \mathbb{1}[\text{dist}_c \in b] \times \ln P^{Au}_t + \varepsilon_{ict},
+\label{eq:espacial}
+\end{equation}
+\begin{itemize}
+\item $c$ es el conglomerado o centro poblado;
+\item $b$ son anillos de distancia a la mina o proyecto de oro más cercano (0--5, 5--10, 10--20, 20--50 km);
+\item $\lambda_{p(c)t}$ son efectos fijos de provincia $\times$ año.
+\end{itemize}
+
+La tabla~\ref{tab:distancia} muestra cuántos hogares encuestados hay en cada anillo: cerca de 1\,000 hogares por año a menos de 5 km y unos 3\,800 a menos de 20 km. En 12 años eso da del orden de 45\,000 observaciones de hogares a menos de 20 km.
+
+Este diseño tiene tres virtudes:
+\begin{itemize}
+\item \textbf{Esquiva el problema de representatividad.} La unidad es el hogar georreferenciado, no el distrito.
+\item \textbf{Absorbe choques comunes.} Los efectos fijos de provincia $\times$ año (o de distrito $\times$ año) absorben la pandemia, el canon y las políticas de cada provincia.
+\item \textbf{Mide el gradiente espacial del efecto}, lo que ayuda a separar la demanda local de trabajo y de insumos de los efectos fiscales, que alcanzan a todo el distrito.
+\end{itemize}
+
+Tiene dos límites:
+\begin{itemize}
+\item \textbf{No identifica efectos institucionales municipales.} Con efectos fijos de distrito $\times$ año, todos los hogares de un distrito comparten municipalidad, así que la variación dentro del distrito no informa sobre la captura del gobierno local.
+\item \textbf{Depende de la calidad de las coordenadas.} En 2014 varían dentro del conglomerado (aparentemente se registran por vivienda); en 2019 casi siempre hay una por conglomerado.
+\end{itemize}
+
+\subsection{E5. Estudios de caso con producción de minas específicas}
+Es la variante más cercana a \citet{aragon2013}: el choque es la producción o las compras de una mina grande y no solo el precio. Con la producción anual por unidad minera que publica el Ministerio de Energía y Minas, el tratamiento puede ser
+\[
+\text{producción}_{mt} \times P_t \times f(\text{dist}_{cm}),
+\]
+es decir, el valor de la producción por la cercanía.
+
+Sirve para minas grandes de oro en roca: Yanacocha, Lagunas Norte, Shahuindo y La Arena, entre otras. También para focos de minería artesanal, aunque ahí no hay registros de producción confiables: Madre de Dios, La Rinconada--Ananea y Pataz.
+
+Es útil como prueba de mecanismo y como robustez. Por sí solo tiene poca validez externa y pocos conglomerados por caso.
+
+\subsection{E6. Control sintético o diferencias en diferencias sintéticas por departamento o provincia}
+La ENAHO sí es representativa por departamento. Un departamento muy expuesto, como Madre de Dios, puede compararse con una combinación ponderada de otros departamentos \citep{abadie2010}, o con diferencias en diferencias sintéticas \citep{arkhangelsky2021}.
+
+Tiene dos ventajas:
+\begin{itemize}
+\item la precisión de cada unidad está garantizada por el diseño muestral;
+\item la inferencia por permutación es natural.
+\end{itemize}
+
+Y tres desventajas:
+\begin{itemize}
+\item muy pocas unidades tratadas;
+\item la exposición se diluye en todo el departamento;
+\item la pandemia golpeó a cada departamento de forma distinta.
+\end{itemize}
+
+Lo veo como un complemento descriptivo para Madre de Dios, no como el diseño principal.
+
+\subsection{E7. Exposición geológica como variación exógena}
+Un yacimiento registrado antes de 2014 es, en parte, resultado del esfuerzo de exploración. Ese esfuerzo depende del acceso, de la presencia del Estado y del historial de conflictos, que también afectan los resultados.
+
+Una alternativa es medir la exposición con la geología:
+\begin{itemize}
+\item la franja metalogenética (la capa de yacimientos trae el campo \texttt{FRANJAMET});
+\item la superficie del distrito dentro de franjas auríferas.
+\end{itemize}
+Esa medida puede usarse directamente en E2 y E3, o como instrumento de la exposición observada. Es más exógena, pero también más ruidosa.
+
+\subsection{E8. Heterogeneidad por tipo de depósito y de minería}
+Dos distinciones ayudan a identificar mecanismos:
+\begin{itemize}
+\item \textbf{Depósitos aluviales (placer) frente a depósitos en roca.} Los aluviales son explotados sobre todo por mineros artesanales e informales, que responden al precio en semanas. Los de roca son de empresas formales, que responden con años de rezago pero generan canon.
+\item \textbf{Formal frente a informal.} Se puede medir con el registro de formalización (REINFO) y con las transferencias de canon.
+\end{itemize}
+Así se separan dos canales de P3: la renta fiscal \citep{brollo2013,caselli2013} y la economía ilegal.
+
+\subsection{E9. Estimación para áreas pequeñas}
+Los modelos de Fay--Herriot \citep{fay1979} o de \citet{elbers2003} producen estimaciones distritales más estables, apoyándose en covariables censales o administrativas.
+
+No los recomiendo para la inferencia causal. El modelo encoge cada distrito hacia lo que predicen sus covariables. Si la exposición al precio no está en el modelo, el encogimiento atenúa el efecto; si está, el resultado depende de la especificación. Sirven solo para describir.
+
+\subsection{E10. Extender el panel a 2004--2013}
+Entre 2004 y 2012 el precio del oro se multiplicó varias veces, y en 2013 cayó con fuerza. Sumar esos años:
+\begin{itemize}
+\item agrega un auge y una caída sin pandemia;
+\item permite estimar efectos con signo opuesto en la caída, una prueba de simetría que la pandemia no puede imitar;
+\item alarga el periodo para revisar tendencias previas.
+\end{itemize}
+El costo es armonizar los factores de expansión, los marcos muestrales y la clasificación CIIU (rev.~3 antes de 2012), y verificar que existan coordenadas en esos años.
+
+\subsection{E11. Datos administrativos complementarios}
+Algunos resultados no se pueden medir bien con la ENAHO, pero sí con registros administrativos de nivel distrital y sin error muestral:
+\begin{itemize}
+\item \textbf{Fiscales:} transferencias de canon minero y ejecución del gasto municipal (MEF, consulta amigable).
+\item \textbf{Actividad informal:} inscripciones en el REINFO, que serían la primera etapa del canal informal.
+\item \textbf{Actividad económica:} luces nocturnas satelitales.
+\item \textbf{Institucionales:} conflictos sociales (reportes mensuales de la Defensoría del Pueblo), resultados electorales y reelección de alcaldes (JNE, ONPE), solicitudes de vacancia, informes de control de la Contraloría y registros municipales (RENAMU).
+\end{itemize}
+Para P3 son indispensables.
+
+\begin{table}[H]
+\centering
+\caption{Resumen de las estrategias}
+\label{tab:catalogo}
+\small
+\begin{tabularx}{\textwidth}{@{}p{3.1cm}LLp{2.1cm}@{}}
+\toprule
+Estrategia & Variación que identifica & Amenaza principal & Uso propuesto \\
+\midrule
+E1 Grupos antes/después & Expuestos vs.\ no expuestos, 2020--25 vs.\ 2014--19 & Pandemia; tendencias diferenciales & Línea de base \\
+E2 Exposición $\times$ precio & Toda la trayectoria del precio del oro & Exogeneidad de la exposición; un solo choque & Línea de base \\
+E3 Multimetálico & Oro vs.\ otros metales dentro de distritos mineros & Correlación entre precios; exposición mixta & \textbf{Principal} \\
+E4 Distancia a minas & Centros poblados cercanos vs.\ lejanos dentro de la provincia & Calidad de coordenadas; efectos de derrame & \textbf{Principal} (P1, P2) \\
+E5 Casos de minas & Producción de una mina $\times$ distancia & Validez externa & Mecanismos \\
+E6 Control sintético & Departamento expuesto vs.\ combinación de otros & Pocas unidades; pandemia & Complemento \\
+E7 Geología & Franjas metalogenéticas & Ruido de medición & Robustez o instrumento \\
+E8 Tipo de depósito & Aluvial vs.\ roca; formal vs.\ informal & Clasificación de depósitos & Mecanismos (P3) \\
+E9 Áreas pequeñas & Modelo de encogimiento & Atenuación del efecto & Descriptivo \\
+E10 Panel 2004--2025 & Auge 2004--12 y caída 2013 & Armonización & Extensión \\
+E11 Administrativos & Registros distritales & Cobertura y calidad de registros & Indispensable (P3) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%==============================================================================
+\section{Estrategia preferida}
+%==============================================================================
+
+\subsection{Diseño}
+Propongo una estrategia en capas. Cada capa responde a una amenaza distinta, y la credibilidad viene de que coincidan.
+
+\begin{enumerate}
+\item \textbf{Núcleo: \emph{shift-share} multimetálico con microdatos (E3), con E1 y E2 como líneas de base.}
+  \begin{itemize}
+  \item \textbf{Unidad:} el hogar (para P1) o la persona (para P2 y P3).
+  \item \textbf{Tratamiento:} $S_{d,Au} \times \ln P^{Au}_t$, controlando por $\sum_{k\neq Au} S_{dk} \ln P^k_t$.
+  \item \textbf{Comparación principal:} dentro de los distritos con yacimientos metálicos registrados antes de 2014.
+  \item \textbf{Comparación secundaria:} contra los distritos sin yacimientos.
+  \item \textbf{Efectos fijos:} de distrito y de departamento $\times$ año.
+  \item \textbf{Ponderación:} factores de expansión, reportando también la versión sin ponderar \citep{solon2015}.
+  \item \textbf{Errores:} agrupados por distrito; como robustez, errores de \citet{conley1999} y \emph{wild cluster bootstrap} \citep{cameron2008}.
+  \end{itemize}
+  Mina o proyecto y solo prospectos van por separado, como acordamos.
+\item \textbf{Capa espacial: distancia a minas de oro (E4), para P1 y P2.}
+  \begin{itemize}
+  \item Efectos fijos de conglomerado (o de centro poblado) y de provincia $\times$ año.
+  \item Anillos de distancia interactuados con $\ln P^{Au}_t$.
+  \item Una ``dona'' que excluye los primeros kilómetros si la contaminación ambiental o el desplazamiento son relevantes.
+  \end{itemize}
+  Esta capa es la que mejor resiste la pandemia, porque compara hogares de la misma provincia y el mismo año.
+\item \textbf{Capa de mecanismos (E8 y E5).}
+  \begin{itemize}
+  \item Heterogeneidad por depósito aluvial o en roca.
+  \item Casos de minas grandes con su producción anual.
+  \item Primera etapa con el REINFO y el canon.
+  \end{itemize}
+\item \textbf{Robustez de la exposición (E7):} misma estimación con exposición geológica.
+\end{enumerate}
+
+\subsection{Tratamiento de 2020--2021}
+No hay una solución única, así que se reportan cuatro versiones:
+\begin{enumerate}[label=(\alph*)]
+\item la muestra completa;
+\item excluyendo 2020--2021;
+\item excluyendo además los meses con cuestionario reducido;
+\item controlando por indicadores de pandemia de nivel distrital (exceso de mortalidad del SINADEF) interactuados con año.
+\end{enumerate}
+La comparación E3 con otros metales y los efectos fijos de provincia $\times$ año de E4 son la defensa principal.
+
+\subsection{Dinámica}
+El precio relevante puede actuar con rezago. Los mineros informales responden en meses; la inversión formal y el canon, en años: el canon de un año se basa en el impuesto a la renta del año anterior. Se estiman especificaciones con el precio contemporáneo y con uno o dos rezagos, y un estudio de eventos alrededor de 2020 y 2024.
+
+\subsection{Por qué esta combinación}
+\begin{itemize}
+\item Usa toda la variación disponible: la trayectoria del precio y las diferencias entre metales.
+\item Compara unidades parecidas: distritos mineros entre sí y hogares de la misma provincia.
+\item Trabaja con microdatos y con el diseño muestral, sin construir cifras distritales imprecisas.
+\item Los dos diseños tienen supuestos de identificación distintos. Si coinciden, la evidencia es mucho más convincente que la de cualquiera por separado.
+\end{itemize}
+
+%==============================================================================
+\section{Problemas metodológicos de la estimación}
+%==============================================================================
+
+\begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.}]
+
+\item \textbf{Representatividad y precisión.}
+  \begin{itemize}
+  \item La ENAHO es representativa por departamento porque su muestra se asigna y estratifica así. Para cualquier otro dominio (un grupo de distritos, un anillo de distancia), el tamaño de muestra es aleatorio y la varianza es mayor.
+  \item Las estimaciones por dominio son aproximadamente insesgadas respecto al diseño si se usan los factores de expansión, pero sus errores estándar deben reconocer los estratos y los conglomerados.
+  \item Las cifras de un solo distrito son ruidosas: la mitad de los distrito-años tiene muestra débil.
+  \item Usarlas como variable dependiente no sesga los coeficientes, pero sí la inferencia si no se pondera. Usarlas como variable explicativa o de control sí genera sesgo de atenuación.
+  \end{itemize}
+
+\item \textbf{La pandemia coincide con el alza del precio.}
+  \begin{itemize}
+  \item El precio salta en 2020, el año del confinamiento.
+  \item La paralización minera, el regreso de migrantes al campo (el salto del empleo agropecuario) y la caída del gasto tuvieron intensidades distintas según la ruralidad y la actividad minera de cada distrito.
+  \item En la ENAHO 2020 parte de las entrevistas fueron telefónicas y con cuestionario reducido, y solo la mitad de los informantes respondió el bloque de confianza del módulo~85.
+  \end{itemize}
+  Los efectos fijos de año no resuelven esto: lo que confunde es la interacción entre la pandemia y la exposición.
+
+\item \textbf{La muestra cambió en 2020--2021.} La proporción de conglomerados que se repite de un año a otro cae a 57--69\%, frente a 80--99\% en los demás años. Si el cambio alteró la composición de la muestra de los distritos expuestos, aparecerá como un efecto espurio. Hay que verificar en las fichas técnicas si hubo cambio de marco muestral y probar la robustez con efectos fijos de conglomerado.
+
+\item \textbf{Poca variación temporal efectiva.}
+  \begin{itemize}
+  \item El precio del oro se mueve casi como un escalón (2014--2019 plano, 2020--2023 alto, 2024--2025 más alto).
+  \item Con un solo choque común, la estimación equivale a pocas comparaciones antes/después, y los errores de un mismo distrito están correlacionados en el tiempo \citep{bertrand2004}.
+  \item El \emph{shift-share} multimetálico y la extensión a 2004--2013 son las únicas formas de agregar variación.
+  \end{itemize}
+
+\item \textbf{La exposición no es aleatoria.}
+  \begin{itemize}
+  \item Los distritos con oro son más rurales y más de sierra, y los de solo prospectos son además más pobres (sección~\ref{sec:balance}).
+  \item Que un yacimiento esté registrado depende del esfuerzo de exploración, ligado al acceso y a la presencia del Estado.
+  \item Si esas características implican tendencias distintas (convergencia de la sierra rural, expansión de programas sociales, carreteras), el diseño las confunde con el efecto del precio.
+  \end{itemize}
+  Defensas: efectos fijos de departamento $\times$ año, controles de tendencias por región natural y ruralidad, exposición geológica, comparación con distritos de otros metales y estudio de eventos.
+
+\item \textbf{Otros choques simultáneos.}
+  \begin{itemize}
+  \item Precios agrícolas (café, cacao), choques climáticos (El Niño costero de 2017), políticas de formalización minera (prórrogas del REINFO) y crisis políticas nacionales (2020--2022) afectan de forma desigual a los distritos.
+  \item Hay que controlar la exposición agrícola: la composición de cultivos del censo agropecuario por precios internacionales.
+  \end{itemize}
+
+\item \textbf{Efectos de derrame y contaminación del grupo de control.}
+  \begin{itemize}
+  \item Trabajadores que viajan diariamente a distritos vecinos, cadenas de proveedores y migración temporal llevan el efecto a distritos clasificados como no expuestos.
+  \item Eso sesga la estimación hacia cero. La base ya marca a los distritos vecinos de los expuestos: se pueden excluir o estimar aparte.
+  \item En el diseño espacial, el gradiente por anillos mide el derrame directamente.
+  \end{itemize}
+
+\item \textbf{Migración y composición.}
+  \begin{itemize}
+  \item Un alza del precio atrae migrantes, a menudo jóvenes y varones, hacia zonas de minería informal.
+  \item El gasto per cápita y la estructura del empleo pueden cambiar porque cambió la población, no porque cambiaron los residentes originales.
+  \item Los factores de expansión se basan en proyecciones censales. En 2019 el módulo~85 todavía usa las proyecciones del censo de 2007. Esas proyecciones no recogen la migración inducida por el precio, ni un posible cambio a las proyecciones del censo de 2017.
+  \end{itemize}
+  Defensas: resultados de composición (edad, sexo, lugar de nacimiento si está disponible), la submuestra panel de la ENAHO y robustez sin ponderar.
+
+\item \textbf{Deflactores y precios locales.}
+  \begin{itemize}
+  \item El gasto real se deflacta con un índice espacial por dominio (17 dominios) y uno temporal por departamento, no con precios locales.
+  \item Si el auge encarece los bienes no transables en los distritos expuestos (vivienda, alimentos preparados, servicios), que es justamente lo que predice la enfermedad holandesa, el gasto ``real'' sobrestima el bienestar.
+  \end{itemize}
+  Defensas: usar el gasto en cantidades (alimentos) cuando sea posible, el valor unitario de los alimentos de la propia ENAHO como índice de precios local, y la pobreza con líneas departamentales como resultado complementario.
+
+\item \textbf{Medición del empleo y del ingreso mineros.}
+  \begin{itemize}
+  \item La minería informal o ilegal tiende a declararse de menos o a clasificarse en otros sectores.
+  \item La actividad principal no capta la minería como ocupación secundaria o estacional.
+  \item El mes de la entrevista importa (la minería aluvial es estacional).
+  \item El ingreso de los independientes mineros es muy ruidoso.
+  \end{itemize}
+  Defensas: incluir la ocupación secundaria, controlar por mes y preferir el gasto como medida de bienestar.
+
+\item \textbf{Las percepciones como sustituto de la institucionalidad.}
+  \begin{itemize}
+  \item La confianza y la opinión sobre la democracia reflejan también factores nacionales (escándalos, crisis presidenciales), sesgos de respuesta y la proporción que responde ``no sabe''.
+  \item La pregunta sobre los principales problemas se refiere al país, no a la localidad.
+  \item La experiencia de soborno es más objetiva, pero solo la responden quienes hicieron trámites y los casos son muy pocos (sección~\ref{sec:outcomes}).
+  \end{itemize}
+  Una caída de la confianza en la municipalidad puede reflejar captura, más expectativas (más canon y la misma provisión de servicios) o más información.
+
+\item \textbf{Muchos resultados a la vez.} Con decenas de indicadores (sectores, instituciones, democracia), algunos saldrán significativos por azar. Defensas:
+  \begin{itemize}
+  \item especificar de antemano los resultados principales;
+  \item agregar familias de indicadores en índices \citep{kling2007,anderson2008};
+  \item corregir por pruebas múltiples \citep{benjamini1995}.
+  \end{itemize}
+
+\item \textbf{Inferencia.}
+  \begin{itemize}
+  \item El tratamiento varía por distrito (o conglomerado) y año, así que los errores deben agruparse al menos a ese nivel.
+  \item Hay correlación espacial entre distritos vecinos y entre distritos con la misma composición de metales \citep{adao2019}.
+  \item En submuestras (un departamento, una mina, depósitos aluviales) los distritos tratados pueden ser pocos. Entonces conviene usar \emph{wild cluster bootstrap} \citep{cameron2008} o inferencia por permutación.
+  \end{itemize}
+
+\item \textbf{Tratamiento continuo y efectos heterogéneos.} Con dosis continuas y efectos que varían entre unidades, el estimador de efectos fijos bidireccionales puede ponderar mal o con pesos negativos \citep{dechaisemartin2020,callaway2021,callaway2024}. Hay que reportar el efecto por niveles de exposición y estimadores robustos a la heterogeneidad.
+
+\item \textbf{Canales que se mezclan.} El precio actúa a la vez por la demanda local de trabajo, el canon, la economía ilegal, los conflictos y la contaminación \citep{aragon2016}. La forma reducida da el efecto total. Separar canales exige las variaciones de E5 y E8 y datos administrativos.
+
+\item \textbf{Validez externa.} Las estimaciones se refieren a los distritos que la ENAHO visita (90 de 120 con mina o proyecto tienen muestra antes y después) y, en el diseño espacial, a los centros poblados encuestados cerca de minas. Los distritos muy pequeños o remotos, donde la minería informal suele ser más intensa, pueden estar subrepresentados.
+\end{enumerate}
+
+%==============================================================================
+\section{Limitaciones de los datos}
+%==============================================================================
+
+\subsection{ENAHO}
+\begin{itemize}
+\item \textbf{Representatividad.} Departamental, por área y nacional. El distrito no es estrato: un distrito puede tener 0 o 1 conglomerado en un año, y cerca de 250 distritos nunca aparecen en 2014--2025.
+\item \textbf{Comparabilidad en el tiempo.} Hay entrevistas telefónicas y cuestionario reducido en 2020--2021, un cambio de muestra visible en 2020--2021, factores de expansión basados en proyecciones censales y cambios de preguntas en el módulo~85 (sección~\ref{sec:outcomes}).
+\item \textbf{Coordenadas.}
+  \begin{itemize}
+  \item Están completas en 2014, 2019 y 2024, pero falta verificarlas en los demás años.
+  \item Su precisión parece cambiar entre años (por vivienda en 2014, por conglomerado en 2019).
+  \item No sabemos si el INEI las desplaza para proteger el anonimato. Hay que revisarlo en la documentación antes de usar anillos de pocos kilómetros.
+  \end{itemize}
+\item \textbf{Panel.} El panel de hogares de la ENAHO es una submuestra pequeña; la base principal es una sucesión de cortes transversales.
+\item \textbf{Medición.} El ingreso de independientes y el empleo informal están mal medidos. La clasificación CIIU depende de cómo se codifica la descripción de la actividad.
+\end{itemize}
+
+\subsection{GEOCATMIN (exposición)}
+\begin{itemize}
+\item Es un catastro de yacimientos, no de producción. Que exista un yacimiento no implica que se explote ni cuánto.
+\item Los registros dependen del esfuerzo de exploración y de inventario del INGEMMET. Las fechas de registro no son las fechas de descubrimiento ni de inicio de operaciones.
+\item El tamaño y la ley de los depósitos no están disponibles de forma homogénea. Las categorías ``mina'', ``proyecto'', ``prospecto'' y ``ocurrencia'' mezclan tamaño y etapa.
+\item La minería informal e ilegal aluvial (por ejemplo, en la Amazonía) puede ocurrir donde no hay yacimientos registrados como mina.
+\end{itemize}
+
+\subsection{Precio}
+\begin{itemize}
+\item El precio internacional en dólares no es el que recibe el minero artesanal: hay descuentos de los acopiadores, impuestos y tipo de cambio.
+\item Conviene probar el precio en soles reales y el precio relativo frente a otros bienes.
+\item Con datos anuales, el promedio del año mezcla meses de entrevista con precios distintos. Se puede asignar a cada entrevista el precio promedio de los 12 meses previos.
+\end{itemize}
+
+\subsection{Datos administrativos}
+\begin{itemize}
+\item Tienen cobertura y calidad desiguales. El REINFO refleja decisiones de formalización, no producción. El canon refleja impuestos de empresas formales con rezago. Los conflictos dependen de lo que registra la Defensoría.
+\item Todos son distritales y sin error muestral, lo que complementa bien a la ENAHO.
+\end{itemize}
+
+%==============================================================================
+\section{Resultados nuevos de la ENAHO: institucionalidad y percepciones}
+\label{sec:outcomes}
+%==============================================================================
+
+\subsection{Qué hay disponible}
+El módulo~85 (Gobernabilidad, Democracia y Transparencia) lo responde una persona de 18 años o más por hogar, con su propio factor de expansión. Revisamos sus preguntas en 2014, 2019 y 2024:
+
+\begin{itemize}
+\item \textbf{Confianza en 21 instituciones} (p1): JNE, ONPE, RENIEC, municipalidad provincial, municipalidad distrital, Policía, Fuerzas Armadas, gobierno regional, Poder Judicial, Congreso, partidos, Contraloría, entre otras. Escala de nada, poco, suficiente, bastante o no sabe. Disponible los 12 años.
+\item \textbf{Principales problemas del país} (p2): corrupción, falta de credibilidad del gobierno, delincuencia, falta de empleo y otros. Disponible los 12 años.
+\item \textbf{Democracia} (p3--p10): si funciona, si es preferible a un gobierno autoritario, respeto de libertades. Disponible los 12 años.
+\item \textbf{Trámites, sobornos y calidad de la atención en 17 instituciones}, incluida la municipalidad distrital (p2b--p2f). Disponible de 2017 (parcialmente) a 2024; no aparece en 2014--2016 ni con los mismos nombres en 2025.
+\end{itemize}
+
+Para la percepción de inseguridad, la ENAHO solo tiene la mención de la delincuencia como problema del país y si el hogar fue afectado por un hecho delictivo. Ambas ya están procesadas en \texttt{delincuencia/}. La percepción de inseguridad propiamente dicha está en la ENAPRES, que es solo urbana.
+
+\subsection{¿Hay muestra suficiente?}
+Sí para la confianza y la democracia; no para la experiencia de soborno.
+\begin{itemize}
+\item Cada año responden unas 2\,100 personas en cada grupo expuesto y unas 23\,800 en los distritos sin oro.
+\item En 2020 solo la mitad respondió el bloque de confianza.
+\item Hacen trámites en la municipalidad distrital unas 130 personas por año en cada grupo expuesto, y reportan soborno entre 3 y 5. Con eso no se puede estimar nada a nivel de grupo.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{Efecto mínimo detectable de indicadores del módulo 85 (diseño E1 con microdatos, 80\% de potencia)}
+\label{tab:emd85}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& \multicolumn{2}{c}{Mina o proyecto} & \multicolumn{2}{c}{Solo prospectos} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Indicador (\% de personas) & Nivel previo & EMD (pp) & Nivel previo & EMD (pp) \\
+\midrule
+Confía en la municipalidad distrital & 14.4 & 3.8 & 15.8 & 2.6 \\
+Confía en la municipalidad provincial & 13.4 & 3.8 & 14.1 & 2.2 \\
+Confía en el gobierno regional & 10.1 & 3.3 & 10.5 & 2.0 \\
+Confía en la Policía & 14.9 & 4.9 & 16.1 & 2.6 \\
+Confía en el Poder Judicial & 11.9 & 2.7 & 11.8 & 2.1 \\
+La corrupción es un problema principal & 41.7 & 3.6 & 40.9 & 3.8 \\
+La democracia funciona bien o muy bien & 34.7 & 3.9 & 41.1 & 3.4 \\
+Prefiere siempre la democracia & 62.7 & 3.3 & 63.8 & 3.4 \\
+Hizo trámites en la municipalidad (2017--2024) & 8.4 & 2.3 & 7.2 & 1.8 \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\footnotesize Nivel previo: promedio ponderado 2014--2019 del grupo. EMD con efectos fijos de distrito y de departamento $\times$ año, ponderado con el factor de gobernabilidad y con errores agrupados por distrito. Fuente: \texttt{factibilidad/resultados/t11}.
+\end{table}
+
+Los EMD de la confianza en instituciones locales (2--4~pp) equivalen a una cuarta o quinta parte del nivel previo. Solo se detectarían efectos medianos o grandes.
+
+\subsection{Cómo usarlos para estudiar la captura}
+\begin{enumerate}
+\item \textbf{Contraste local menos nacional dentro de la misma persona.} La diferencia entre la confianza en la municipalidad distrital y la confianza en una institución nacional (JNE, Congreso) elimina la disposición general a confiar de cada persona y los choques políticos nacionales, como las crisis de 2020--2022. Si el oro afecta la institucionalidad local, el efecto debería concentrarse en las instituciones locales.
+\item \textbf{Índices por familia:} confianza local, confianza nacional, valoración de la democracia y percepción de corrupción \citep{kling2007,anderson2008}. Así se reduce el problema de pruebas múltiples.
+\item \textbf{Calidad de la atención municipal} (p2f): disponible solo para quienes hicieron trámites. Sirve como resultado secundario agregado a nivel de grupo.
+\item \textbf{Complementar con datos administrativos:} ejecución del gasto y del canon, reelección de alcaldes, solicitudes de vacancia, conflictos e informes de control. La captura es un fenómeno de los gobiernos locales, y esos registros la miden más directamente que las percepciones.
+\end{enumerate}
+
+La captura se manifiesta en el nivel municipal. Por eso la variación útil para P3 es entre distritos (E1--E3 y E8), no dentro del distrito (E4).
+
+%==============================================================================
+\section{Estructura del mercado laboral y enfermedad holandesa}
+%==============================================================================
+
+\subsection{¿Se puede analizar?}
+Sí. Es la pregunta con mejores condiciones en la ENAHO:
+\begin{itemize}
+\item la muestra de ocupados es grande (unas 61\,000 personas por año);
+\item la clasificación CIIU es homogénea desde 2014;
+\item los EMD son de 1 a 4 pp por sector (tabla~\ref{tab:emd}).
+\end{itemize}
+La metodología es la misma (E3 y E4), con la persona como unidad y varios resultados por sector.
+
+\subsection{Qué predice la teoría}
+\citet{corden1982} distinguen dos efectos de un auge en un sector de recursos:
+\begin{itemize}
+\item el \emph{efecto movimiento de recursos}: el sector en auge atrae trabajo de los demás sectores;
+\item el \emph{efecto gasto}: el ingreso adicional eleva la demanda y el precio de los bienes no transables.
+\end{itemize}
+Ambos reducen los transables (agricultura, manufactura) y aumentan los no transables (construcción, comercio, servicios).
+
+La evidencia local es mixta:
+\begin{itemize}
+\item \citet{allcott2018} no encuentran contracción de la manufactura en los auges petroleros de Estados Unidos;
+\item \citet{kotsadam2016} muestran que la apertura de minas en África desplaza el empleo femenino de la agricultura a los servicios;
+\item \citet{aragon2016} documentan pérdidas de productividad agrícola por contaminación cerca de minas de oro en Ghana.
+\end{itemize}
+Este último canal también reduciría el empleo agrícola, pero por una razón distinta.
+
+\subsection{Diseño específico}
+\begin{enumerate}
+\item \textbf{Participación de cada sector.} Una ecuación lineal por sector con la misma especificación. Como las participaciones suman uno, los coeficientes suman cero y se pueden leer como una descomposición de la reasignación.
+\item \textbf{Márgenes de ajuste.} Tasa de ocupación, horas, categoría ocupacional (asalariado o independiente), informalidad y empleo femenino.
+\item \textbf{Salarios por sector.} El ingreso laboral real en los sectores no mineros mide el derrame por salarios. Un aumento de los salarios agrícolas, sin aumento del empleo agrícola, es la firma del movimiento de recursos.
+\item \textbf{Precios locales.} El valor unitario de los alimentos de la ENAHO sirve como prueba del efecto gasto.
+\item \textbf{Mercado laboral local.} Conviene definirlo de forma más amplia que el distrito (provincia o radio de 20--50~km, usando las coordenadas), porque el empleo se mueve entre distritos vecinos.
+\end{enumerate}
+
+Hay dos precauciones específicas:
+\begin{itemize}
+\item El salto del empleo agropecuario de 2020--2021 (figura~\ref{fig:sectores}) es un efecto de la pandemia que se parece a una reasignación. Ahí la comparación con distritos de otros metales y la exclusión de 2020--2021 son esenciales.
+\item Los mineros informales pueden declararse agricultores, lo que atenuaría el movimiento hacia la minería medido.
+\end{itemize}
+
+\begin{table}[H]
+\centering
+\caption{Efecto mínimo detectable del gasto y de la estructura del empleo (diseño E1 con microdatos, 80\% de potencia)}
+\label{tab:emd}
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& \multicolumn{2}{c}{Mina o proyecto} & \multicolumn{2}{c}{Solo prospectos} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Resultado & Nivel previo & EMD & Nivel previo & EMD \\
+\midrule
+Gasto real per cápita (EMD en \%) & --- & 6.5 & --- & 6.8 \\
+Minería metalífera (\% de ocupados; EMD en pp) & 6.5 & 1.6 & 1.2 & 0.7 \\
+Agropecuario & 33.5 & 3.9 & 49.3 & 4.1 \\
+Comercio & 17.3 & 2.4 & 13.7 & 2.2 \\
+Transporte y alojamiento & 12.7 & 1.9 & 10.6 & 1.7 \\
+Construcción & 6.5 & 1.2 & 4.3 & 0.9 \\
+Manufactura & 5.9 & 1.6 & 5.3 & 1.3 \\
+Otros servicios & 17.2 & 2.2 & 15.2 & 2.2 \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\footnotesize Fuente: \texttt{factibilidad/resultados/t7}. Nivel previo: promedio ponderado 2014--2019 del grupo.
+\end{table}
+
+%==============================================================================
+\section{Datos de apoyo}
+%==============================================================================
+
+\subsection{Balance previo entre grupos}
+\label{sec:balance}
+\begin{table}[H]
+\centering
+\caption{Características de los grupos, 2014--2019}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+& Mina o proyecto & Solo prospectos & Sin oro \\
+\midrule
+Población rural (promedio distrital) & 65\% & 73\% & 61\% \\
+Distritos de sierra & 69\% & 80\% & 62\% \\
+Ocupados en minería metalífera (promedio distrital) & 8.7\% & 2.0\% & 0.8\% \\
+Gasto real per cápita (mediana distrital, soles de 2025) & 711 & 598 & 656 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Hogares según su distancia a minas de oro}
+\begin{table}[H]
+\centering
+\caption{Hogares encuestados por la ENAHO según su distancia a la mina o proyecto de oro (registrado antes de 2014) más cercano}
+\label{tab:distancia}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{2014} & \multicolumn{3}{c}{2019} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Distancia & Hogares & Conglomerados & Centros pobl. & Hogares & Conglomerados & Centros pobl. \\
+\midrule
+0--5 km & 882 & 148 & 84 & 967 & 155 & 85 \\
+5--10 km & 1\,221 & 206 & 109 & 1\,301 & 201 & 113 \\
+10--20 km & 1\,421 & 224 & 229 & 1\,586 & 233 & 265 \\
+20--50 km & 6\,515 & 989 & 780 & 7\,339 & 1\,107 & 965 \\
+50 km o más & 20\,809 & 3\,286 & 1\,896 & 23\,372 & 3\,669 & 2\,301 \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\footnotesize Hogares con entrevista completa o incompleta del módulo~100. Distancia geodésica a los 276 puntos de minas o proyectos de oro de GEOCATMIN. En 2024 las cifras son similares (992 hogares a 0--5 km). Fuente: \texttt{factibilidad/resultados/t12}.
+\end{table}
+
+%==============================================================================
+\section{Hoja de ruta y decisiones pendientes}
+%==============================================================================
+
+\begin{enumerate}
+\item \textbf{Construir la exposición multimetálica} con la capa completa de GEOCATMIN y las series anuales de precios de los metales (Banco Mundial). Definir cómo se mide la exposición: indicador por metal, número de yacimientos o proporción.
+\item \textbf{Procesar las coordenadas del módulo~100} de 2014--2025 y verificar su precisión. Elegir el conjunto de minas para los anillos: todas las minas y proyectos, o solo las unidades en producción según el MINEM.
+\item \textbf{Procesar el módulo~85} con los indicadores de la tabla~\ref{tab:emd85} y los índices por familia.
+\item \textbf{Especificar los resultados principales de antemano} (un plan de análisis), incluida la regla para 2020--2021.
+\item \textbf{Estimar en el orden E1/E2, E3 y E4}, con estudio de eventos y robustez de inferencia.
+\item \textbf{Incorporar los datos administrativos para P3}: canon, REINFO, conflictos y elecciones.
+\end{enumerate}
+
+%==============================================================================
+\begin{thebibliography}{99}
+\bibitem[Abadie et~al.(2010)]{abadie2010} Abadie, A., Diamond, A. y Hainmueller, J. (2010). Synthetic control methods for comparative case studies: Estimating the effect of California's tobacco control program. \emph{Journal of the American Statistical Association}, 105(490), 493--505.
+\bibitem[Adão et~al.(2019)]{adao2019} Adão, R., Kolesár, M. y Morales, E. (2019). Shift-share designs: Theory and inference. \emph{Quarterly Journal of Economics}, 134(4), 1949--2010.
+\bibitem[Allcott y Keniston(2018)]{allcott2018} Allcott, H. y Keniston, D. (2018). Dutch disease or agglomeration? The local economic effects of natural resource booms in modern America. \emph{Review of Economic Studies}, 85(2), 695--731.
+\bibitem[Anderson(2008)]{anderson2008} Anderson, M. L. (2008). Multiple inference and gender differences in the effects of early intervention. \emph{Journal of the American Statistical Association}, 103(484), 1481--1495.
+\bibitem[Aragón y Rud(2013)]{aragon2013} Aragón, F. M. y Rud, J. P. (2013). Natural resources and local communities: Evidence from a Peruvian gold mine. \emph{American Economic Journal: Economic Policy}, 5(2), 1--25.
+\bibitem[Aragón y Rud(2016)]{aragon2016} Aragón, F. M. y Rud, J. P. (2016). Polluting industries: Evidence from mining in Ghana. \emph{Economic Journal}, 126(597), 1980--2011.
+\bibitem[Arkhangelsky et~al.(2021)]{arkhangelsky2021} Arkhangelsky, D., Athey, S., Hirshberg, D. A., Imbens, G. W. y Wager, S. (2021). Synthetic difference-in-differences. \emph{American Economic Review}, 111(12), 4088--4118.
+\bibitem[Benjamini y Hochberg(1995)]{benjamini1995} Benjamini, Y. y Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. \emph{Journal of the Royal Statistical Society: Series B}, 57(1), 289--300.
+\bibitem[Bertrand et~al.(2004)]{bertrand2004} Bertrand, M., Duflo, E. y Mullainathan, S. (2004). How much should we trust differences-in-differences estimates? \emph{Quarterly Journal of Economics}, 119(1), 249--275.
+\bibitem[Borusyak et~al.(2022)]{borusyak2022} Borusyak, K., Hull, P. y Jaravel, X. (2022). Quasi-experimental shift-share research designs. \emph{Review of Economic Studies}, 89(1), 181--213.
+\bibitem[Brollo et~al.(2013)]{brollo2013} Brollo, F., Nannicini, T., Perotti, R. y Tabellini, G. (2013). The political resource curse. \emph{American Economic Review}, 103(5), 1759--1796.
+\bibitem[Callaway y Sant'Anna(2021)]{callaway2021} Callaway, B. y Sant'Anna, P. H. C. (2021). Difference-in-differences with multiple time periods. \emph{Journal of Econometrics}, 225(2), 200--230.
+\bibitem[Callaway et~al.(2024)]{callaway2024} Callaway, B., Goodman-Bacon, A. y Sant'Anna, P. H. C. (2024). Difference-in-differences with a continuous treatment. NBER Working Paper.
+\bibitem[Cameron et~al.(2008)]{cameron2008} Cameron, A. C., Gelbach, J. B. y Miller, D. L. (2008). Bootstrap-based improvements for inference with clustered errors. \emph{Review of Economics and Statistics}, 90(3), 414--427.
+\bibitem[Caselli y Michaels(2013)]{caselli2013} Caselli, F. y Michaels, G. (2013). Do oil windfalls improve living standards? Evidence from Brazil. \emph{American Economic Journal: Applied Economics}, 5(1), 208--238.
+\bibitem[Conley(1999)]{conley1999} Conley, T. G. (1999). GMM estimation with cross sectional dependence. \emph{Journal of Econometrics}, 92(1), 1--45.
+\bibitem[Corden y Neary(1982)]{corden1982} Corden, W. M. y Neary, J. P. (1982). Booming sector and de-industrialisation in a small open economy. \emph{Economic Journal}, 92(368), 825--848.
+\bibitem[de Chaisemartin y D'Haultfœuille(2020)]{dechaisemartin2020} de Chaisemartin, C. y D'Haultfœuille, X. (2020). Two-way fixed effects estimators with heterogeneous treatment effects. \emph{American Economic Review}, 110(9), 2964--2996.
+\bibitem[Dube y Vargas(2013)]{dube2013} Dube, O. y Vargas, J. F. (2013). Commodity price shocks and civil conflict: Evidence from Colombia. \emph{Review of Economic Studies}, 80(4), 1384--1421.
+\bibitem[Elbers et~al.(2003)]{elbers2003} Elbers, C., Lanjouw, J. O. y Lanjouw, P. (2003). Micro-level estimation of poverty and inequality. \emph{Econometrica}, 71(1), 355--364.
+\bibitem[Fay y Herriot(1979)]{fay1979} Fay, R. E. y Herriot, R. A. (1979). Estimates of income for small places: An application of James--Stein procedures to census data. \emph{Journal of the American Statistical Association}, 74(366), 269--277.
+\bibitem[Goldsmith-Pinkham et~al.(2020)]{goldsmith2020} Goldsmith-Pinkham, P., Sorkin, I. y Swift, H. (2020). Bartik instruments: What, when, why, and how. \emph{American Economic Review}, 110(8), 2586--2624.
+\bibitem[Kling et~al.(2007)]{kling2007} Kling, J. R., Liebman, J. B. y Katz, L. F. (2007). Experimental analysis of neighborhood effects. \emph{Econometrica}, 75(1), 83--119.
+\bibitem[Kotsadam y Tolonen(2016)]{kotsadam2016} Kotsadam, A. y Tolonen, A. (2016). African mining, gender, and local employment. \emph{World Development}, 83, 325--339.
+\bibitem[Pécastaing y Chávez(2020)]{pecastaing2020} Pécastaing, N. y Chávez, C. (2020). The impact of El Niño phenomenon on dry forest-dependent communities' welfare in the northern coast of Peru. \emph{Ecological Economics}, 178, 106820.
+\bibitem[Rambachan y Roth(2023)]{rambachan2023} Rambachan, A. y Roth, J. (2023). A more credible approach to parallel trends. \emph{Review of Economic Studies}, 90(5), 2555--2591.
+\bibitem[Roth(2022)]{roth2022} Roth, J. (2022). Pretest with caution: Event-study estimates after testing for parallel trends. \emph{American Economic Review: Insights}, 4(3), 305--322.
+\bibitem[Solon et~al.(2015)]{solon2015} Solon, G., Haider, S. J. y Wooldridge, J. M. (2015). What are we weighting for? \emph{Journal of Human Resources}, 50(2), 301--316.
+\end{thebibliography}
+
+\end{document}

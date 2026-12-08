@@ -16,6 +16,8 @@ guardan ni se imprimen (decisión F7).
 | `funciones.R` | Constantes, agrupación de sectores y errores estándar según el diseño muestral |
 | `01_base.R` | Construye la base distrito-año y la tabla de exposición |
 | `02_diagnostico.R` | Tablas `t1`–`t8` y gráficos `g1`–`g4` en `resultados/` |
+| `03_exploracion.R` | Tablas `t9`–`t12`: preguntas de institucionalidad del módulo 85 (disponibilidad, muestra y EMD) y hogares según su distancia a minas de oro, con las coordenadas del módulo 100. Descarga los microdatos a `cache/` (ignorada por git) |
+| `documento/estrategia_metodologica.{tex,pdf}` | Estrategia metodológica, problemas de estimación y limitaciones de los datos |
 | `datos_procesados/distrito_anio_factibilidad.{parquet,csv}` | 21,996 filas = 1,833 unidades distritales de 2014 × 12 años |
 | `datos_procesados/distritos_exposicion.{parquet,csv}` | Una fila por unidad distrital: grupo de exposición, vecindad, número de yacimientos |
 
@@ -25,6 +27,8 @@ fixest y ggplot2):
 ```
 Rscript factibilidad/01_base.R
 Rscript factibilidad/02_diagnostico.R
+Rscript factibilidad/03_exploracion.R
+cd factibilidad/documento && latexmk -pdf estrategia_metodologica.tex
 ```
 
 ## Variables de la base distrito-año
