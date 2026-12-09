@@ -1,0 +1,570 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[spanish,es-nodecimaldot,es-tabla,es-noshorthands]{babel}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array}
+\usepackage{enumitem}
+\usepackage[authoryear,round]{natbib}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
+\usepackage{caption}
+\usepackage{float}
+
+\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{3em}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\renewcommand{\arraystretch}{1.15}
+\captionsetup{font=small,labelfont=bf}
+
+\newcommand{\cerca}{\mathit{Cerca}}
+
+\title{Precio del oro y mercados laborales locales en el Perú, 2014--2025\\[4pt]
+\large Especificación econométrica}
+\author{Documento de trabajo}
+\date{Diciembre de 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Este documento describe la especificación econométrica del estudio. Explica la ecuación principal, cada uno de sus componentes y los modelos auxiliares. Para cada paso indica las fuentes donde se puede estudiar el método con más detalle. El documento no presenta resultados ni discute las amenazas a la validez del diseño. Esos temas se tratan por separado.
+\end{abstract}
+
+\tableofcontents
+
+%======================================================================
+\section{Propósito y alcance}
+%======================================================================
+
+El estudio pregunta cómo cambia el mercado laboral de los pueblos cercanos a minas de oro cuando sube el precio internacional del oro. Se analizan dos tipos de cambio:
+\begin{enumerate}
+\item la distribución de los trabajadores entre sectores (agricultura, minería, comercio, construcción y otros);
+\item la informalidad del empleo, los salarios y las horas de trabajo.
+\end{enumerate}
+
+Este documento tiene dos objetivos. El primero es dejar escrita la especificación antes de estimarla. El segundo es que un lector pueda aprender a construir este tipo de modelo. Por eso cada sección termina con las referencias principales sobre el tema que trata. La sección~\ref{sec:lectura} ordena esas referencias en una guía de lectura.
+
+%======================================================================
+\section{El modelo}\label{sec:modelo}
+%======================================================================
+
+\subsection{Ecuación principal}
+
+La ecuación principal es
+\begin{equation}\label{eq:principal}
+\begin{split}
+Y_{icpmt} = {} & \beta\,\big(\cerca_c \times L^{Au}_{mt}\big)
+ + \sum_{k\in\{Cu,\,Poli\}} \gamma_k\,\big(\cerca^{k}_c \times L^{k}_{mt}\big)
+ + \sum_{j\in\{\text{café},\,\text{cacao}\}} \phi_j\,\big(S^{j}_{d(c)} \times L^{j}_{mt}\big) \\
+ & + \alpha_c + \delta_{pt} + \lambda_{a(c)t} + \mu_{tm} + \varepsilon_{icpmt}.
+\end{split}
+\end{equation}
+
+Los subíndices son:
+\begin{itemize}
+\item $i$: persona ocupada de 14 años o más;
+\item $c$: centro poblado donde vive la persona;
+\item $p$: provincia; $d(c)$: distrito del centro poblado; $a(c)$: área (urbana o rural) del centro poblado;
+\item $t$: año de la entrevista; $m$: mes de la entrevista.
+\end{itemize}
+
+Los términos son:
+\begin{itemize}
+\item $Y_{icpmt}$: variable de resultado (por ejemplo, 1 si la persona trabaja en minería metálica y 0 si no).
+\item $\cerca_c$: 1 si el centro poblado está a menos de 15 km de una mina o proyecto de oro registrado antes de 2014, y 0 si no.
+\item $L^{Au}_{mt}$: logaritmo del precio real del oro, promedio de los 12 meses anteriores al mes de la entrevista.
+\item $\cerca^{k}_c \times L^{k}_{mt}$: la misma construcción para minas de cobre y polimetálicas, con su propio precio.
+\item $S^{j}_{d(c)} \times L^{j}_{mt}$: participación del café o del cacao en la superficie agrícola del distrito, multiplicada por el logaritmo de su precio.
+\item $\alpha_c$, $\delta_{pt}$, $\lambda_{a(c)t}$, $\mu_{tm}$: efectos fijos de centro poblado, provincia por año, área por año y año por mes.
+\item $\varepsilon_{icpmt}$: error.
+\end{itemize}
+
+El parámetro de interés es $\beta$. La sección~\ref{sec:pasos} explica cada término.
+
+\subsection{Tipo de modelo}
+
+La ecuación~\eqref{eq:principal} es un modelo de diferencias en diferencias. Tiene dos componentes que se multiplican:
+\begin{itemize}
+\item una \textbf{exposición}, $\cerca_c$, que varía entre centros poblados y no cambia en el tiempo;
+\item un \textbf{choque}, $L^{Au}_{mt}$, que varía en el tiempo y es el mismo para todos los centros poblados.
+\end{itemize}
+
+En la especificación principal la exposición es binaria. Hay un grupo de centros poblados expuestos (cercanos) y un grupo de comparación (lejanos). El choque es continuo. Por eso el tratamiento, $\cerca_c \times L^{Au}_{mt}$, vale cero para los lejanos y para los cercanos sube y baja con el precio del oro.
+
+El cuadro~\ref{tab:familia} ubica este diseño entre otros de la misma familia. Todos usan el producto de una exposición fija por un choque en el tiempo. Se diferencian en si cada componente es binario o continuo.
+
+\begin{table}[H]
+\centering
+\caption{Diseños de diferencias en diferencias según la exposición y el choque}\label{tab:familia}
+\small
+\begin{tabularx}{\textwidth}{p{3.2cm}LL}
+\toprule
+ & \textbf{Choque binario} (antes/después) & \textbf{Choque continuo} (una serie en el tiempo) \\
+\midrule
+\textbf{Exposición binaria} & Diferencias en diferencias clásica. & \textbf{Este estudio}: cerca/lejos $\times$ precio del oro. También \citet{aragon2013}, con la expansión de compras de una mina. \\
+\addlinespace
+\textbf{Exposición continua} & Diseños de intensidad: \citet{card1992} (salario mínimo), \citet{duflo2001} (escuelas), \citet{acemoglu2004} (movilización militar). & \citet{dube2013} (área de café $\times$ precio del café); \citet{berman2017} (minas $\times$ precio de minerales). En este estudio, la versión con anillos de distancia (sección~\ref{sec:anillos}). \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+El diseño también pertenece a la familia \emph{shift-share} o de Bartik. En esa familia, la exposición de cada lugar a varios sectores (las participaciones, o \emph{shares}) se multiplica por los choques de cada sector (los \emph{shifts}) \citep{bartik1991}. Este estudio tiene un solo sector y un solo choque. \citet{goldsmith2020} muestran que, con un solo choque, el estimador de Bartik es un diseño de diferencias en diferencias, y que la identificación depende de que la exposición sea exógena. \citet{borusyak2022} estudian el caso opuesto, con muchos choques, donde la identificación puede venir de los choques. Ese caso no aplica aquí.
+
+\paragraph{Fuentes.} Para diferencias en diferencias en general: \citet[cap.~5]{angrist2009}, \citet[cap.~9]{cunningham2021} y \citet[cap.~18]{huntington2021}. Para la familia \emph{shift-share}: \citet{goldsmith2020}, \citet{borusyak2022} y la guía práctica de \citet{borusyak2025}. Para diseños con tratamiento continuo: \citet{callaway2024} y \citet{chaisemartin2023}.
+
+%======================================================================
+\section{Explicación intuitiva}\label{sec:intuicion}
+%======================================================================
+
+Esta sección responde cinco preguntas sobre lo que mide $\beta$. Usa la menor cantidad posible de notación.
+
+\subsection{¿Qué efecto mide?}
+
+Dentro de una provincia hay pueblos cerca de minas de oro y pueblos lejos de ellas. Cada año se mide, por ejemplo, el porcentaje de trabajadores que trabaja en minería en cada grupo. La diferencia entre los dos grupos puede cambiar de un año a otro.
+
+$\beta$ mide cuánto cambia esa diferencia cuando cambia el precio del oro. Si $\beta$ es positivo para la minería, la brecha entre cercanos y lejanos crece en los años de precio alto y se reduce en los años de precio bajo.
+
+Como el precio entra en logaritmo, $\beta$ es el cambio en la diferencia por cada punto logarítmico del precio. Un punto logarítmico equivale a multiplicar el precio por 2.7, lo cual es un cambio muy grande. Por eso conviene expresar $\beta$ para cambios observados:
+\begin{itemize}
+\item entre 2022--2023 y 2024--2025, el logaritmo del precio real (promedio de 12 meses previos) subió 0.20; el efecto de ese auge es $0.20\,\beta$;
+\item entre el punto más bajo (2016) y 2025 subió 0.57; el efecto de ese cambio es $0.57\,\beta$.
+\end{itemize}
+
+Si la variable de resultado es binaria, $\beta$ está en puntos porcentuales (multiplicando por 100). Si es el logaritmo del salario multiplicado por 100, $\beta$ está aproximadamente en por ciento.
+
+$\beta$ es un efecto \textbf{relativo}. Mide la respuesta de los pueblos cercanos menos la respuesta de los pueblos lejanos. El precio del oro también puede afectar a los pueblos lejanos, por ejemplo si sus trabajadores se van a trabajar a las minas. Ese efecto no se observa por separado. La sección~\ref{sec:supuestos} vuelve sobre este punto.
+
+$\beta$ es también un efecto de la \textbf{cercanía} a una mina conocida, combinada con el precio. No todos los pueblos cercanos tienen actividad minera, y la intensidad de la minería varía mucho entre ellos. $\beta$ promedia sobre todos los pueblos cercanos, tengan o no actividad minera.
+
+\subsection{¿El efecto para quién?}
+
+El efecto se refiere a:
+\begin{itemize}
+\item personas ocupadas de 14 años o más;
+\item que residen en viviendas particulares encuestadas por la ENAHO; la población de estudio de la encuesta son las viviendas particulares y sus ocupantes \citep{inei2021}, por lo que es probable que no incluya a quienes viven en campamentos u otras viviendas colectivas;
+\item en centros poblados a menos de 15 km de minas o proyectos de oro registrados antes de 2014;
+\item en provincias que tienen a la vez centros poblados cercanos y lejanos.
+\end{itemize}
+
+Las personas no se siguen en el tiempo. Cada año la ENAHO encuesta a hogares distintos. Por eso $\beta$ describe a la \textbf{población que vive en el pueblo en el momento de la entrevista}. Si el auge atrae migrantes, ellos forman parte de esa población. $\beta$ incluye entonces dos cosas: los cambios en las decisiones de quienes ya vivían en el pueblo y los cambios en quién vive en el pueblo. Para la pregunta del estudio, que trata del mercado laboral local, ambos cambios son parte del efecto.
+
+Algunas variables de resultado se miden solo en un subgrupo. El salario se mide entre los trabajadores que no trabajan en minería. Así, el salario mide el efecto del auge sobre los demás sectores del pueblo.
+
+La regresión usa el factor de expansión de la ENAHO. Por eso cada persona representa a la cantidad de personas que le asigna la encuesta, y los pueblos más poblados pesan más \citep{solon2015}.
+
+\subsection{¿En qué momento y lugar?}
+
+\paragraph{Lugar.} El efecto se estima en las zonas donde el catastro geológico (GEOCATMIN) registra minas o proyectos de oro antes de 2014. La comparación se hace siempre dentro de una misma provincia. El estudio no informa sobre provincias sin minas de oro registradas.
+
+\paragraph{Momento.} El periodo es 2014--2025. El precio que entra en el modelo es el promedio de los 12 meses anteriores a la entrevista. Por eso $\beta$ mide la respuesta al precio del año anterior. Es una respuesta de corto y mediano plazo. El modelo no mide ajustes que toman varios años, como la apertura de nuevas minas formales.
+
+El cuadro~\ref{tab:pesos} muestra un hecho importante. La variación del precio no se reparte por igual entre los años. Una regresión con efectos fijos usa las desviaciones del precio respecto a su promedio, y los años con desviaciones grandes pesan más. En el periodo, 2025 tiene la desviación más grande. Por eso, en una aproximación simple, 2025 aporta cerca de la mitad de la variación que identifica $\beta$. Los años 2015--2019, de precio bajo, aportan algo más de un tercio. La sección~\ref{sec:pesos} explica el cálculo.
+
+\begin{table}[H]
+\centering
+\caption{Peso aproximado de cada año en la variación del precio que usa el modelo}\label{tab:pesos}
+\small
+\begin{tabular}{lcccccccccccc}
+\toprule
+Año & 2015 & 2016 & 2017 & 2018 & 2019 & 2020 & 2021 & 2022 & 2023 & 2024 & 2025 \\
+\midrule
+$L^{Au}$ promedio & 7.42 & 7.38 & 7.42 & 7.42 & 7.41 & 7.58 & 7.72 & 7.65 & 7.60 & 7.70 & 7.95 \\
+Peso (\%) & 6.6 & 10.8 & 6.4 & 6.2 & 7.8 & 1.5 & 6.7 & 2.1 & 0.4 & 5.7 & 46.0 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.95\textwidth}\footnotesize
+Nota: $L^{Au}$ es el logaritmo del precio real del oro (USD de septiembre de 2025, deflactado con el IPC de Estados Unidos), promedio de los 12 meses previos a cada mes. El peso de cada año es la suma de $(L^{Au}_{mt}-\bar L)^2$ en sus meses, como porcentaje del total. Supone el mismo número de entrevistas por mes. El año 2014 no aparece porque la serie de precios disponible empieza en enero de 2014 (sección~\ref{sec:pendientes}).
+\end{minipage}
+\end{table}
+
+En términos prácticos, la estimación principal compara sobre todo los años 2015--2019 con 2025. Cuando se agregue la ENAHO 2026, el peso de los años de precio alto aumentará, porque en 2026 el precio real subió más.
+
+\subsection{¿El efecto es distinto según las características de las observaciones?}
+
+Es probable que sí. Hay cuatro fuentes de diferencia previstas:
+\begin{enumerate}
+\item \textbf{Tipo de yacimiento.} La minería aluvial (en ríos) y la minería filoniana (en vetas, subterránea) usan tecnologías y cantidades de trabajo distintas. Es posible que respondan al precio de forma distinta.
+\item \textbf{Distancia.} El efecto puede ser mayor a 0--5 km que a 5--15 km.
+\item \textbf{Características de las personas.} Los hombres jóvenes son quienes más entran a la minería. Es posible que su respuesta sea mayor.
+\item \textbf{Periodo.} La respuesta a un precio muy alto, como el de 2025, puede ser mayor o menor que la respuesta a cambios moderados del precio.
+\end{enumerate}
+
+Cuando el efecto varía entre observaciones, $\beta$ es un promedio ponderado de los efectos de cada una. Los pesos no son iguales. La sección~\ref{sec:pesos} muestra que pesan más:
+\begin{itemize}
+\item las provincias con una proporción similar de pueblos cercanos y lejanos;
+\item las provincias más pobladas, por el factor de expansión;
+\item los meses con precios más alejados del promedio, sobre todo 2025.
+\end{itemize}
+
+\subsection{¿Qué hacemos con ello?}
+
+Se siguen cinco pasos.
+\begin{enumerate}
+\item \textbf{Reportar $\beta$ como un promedio ponderado.} Junto con $\beta$ se reportan los pesos por año (cuadro~\ref{tab:pesos}) y por provincia. Así el lector sabe qué lugares y qué años determinan el resultado.
+\item \textbf{Mostrar la evolución año por año.} El estudio de eventos (sección~\ref{sec:eventos}) estima la diferencia entre cercanos y lejanos en cada año. Permite ver si el efecto sigue al precio en todo el periodo o si aparece solo en 2025.
+\item \textbf{Probar si el auge reciente es distinto.} La prueba de linealidad (sección~\ref{sec:linealidad}) estima por separado la respuesta al precio desde 2024.
+\item \textbf{Estimar las diferencias previstas.} Se estiman las cuatro fuentes de diferencia de la subsección anterior con interacciones definidas de antemano (sección~\ref{sec:heterogeneidad}). No se buscan otros subgrupos después de ver los resultados.
+\item \textbf{Corregir por pruebas múltiples.} Al estimar muchos efectos, algunos salen significativos por azar. Se aplica la corrección de la sección~\ref{sec:multiples}.
+\end{enumerate}
+
+\paragraph{Fuentes.} Sobre qué promedia una regresión cuando los efectos varían: \citet{angrist1998}, \citet[sec.~3.3]{angrist2009}, \citet{gibbons2019} y \citet{sloczynski2022}. Sobre este problema en diferencias en diferencias: \citet{chaisemartin2020} y \citet{chaisemartin2023}. Sobre la interpretación cuando el tratamiento es continuo: \citet{callaway2024}.
+
+%======================================================================
+\section{Construcción paso a paso}\label{sec:pasos}
+%======================================================================
+
+\subsection{Unidad de observación y muestra}
+
+El estudio usa tres unidades:
+\begin{itemize}
+\item \textbf{Unidad de observación:} la persona ocupada de 14 años o más. Los datos son cortes transversales repetidos de la ENAHO 2014--2025.
+\item \textbf{Unidad de tratamiento:} el centro poblado. La exposición se define para cada centro poblado.
+\item \textbf{Unidad de inferencia:} la zona minera (sección~\ref{sec:inferencia}).
+\end{itemize}
+
+La muestra incluye a las personas de las provincias que tienen centros poblados cercanos y lejanos. En las demás provincias no hay comparación posible dentro de la provincia.
+
+La estimación con personas da los mismos coeficientes que una estimación con celdas de centro poblado por mes. Eso ocurre porque ningún regresor varía entre personas de la misma celda: el modelo no tiene covariables individuales. Se usa el nivel de persona porque las celdas son muy pequeñas y porque algunos resultados (el salario) se miden en subgrupos de personas.
+
+La ENAHO publica el código del centro poblado y un punto de referencia del conglomerado para cada hogar. En la mayoría de los años el punto es el mismo para todo el conglomerado. Un conglomerado tiene unos seis hogares encuestados. En zonas rurales, un conglomerado suele coincidir con un centro poblado.
+
+\subsection{Exposición: cercanía a minas de oro}\label{sec:exposicion}
+
+La exposición se construye en cuatro pasos:
+\begin{enumerate}
+\item \textbf{Minas.} Se toman de GEOCATMIN las minas y proyectos de oro cuya fecha de registro de campo es anterior a 2014. Son 375 registros. Usar solo registros previos al periodo evita que la exposición dependa del propio auge.
+\item \textbf{Distancia.} Para cada hogar se calcula la distancia geodésica entre su punto de referencia y la mina de oro más cercana.
+\item \textbf{Distancia fija por centro poblado.} El punto de un mismo centro poblado cambia un poco entre años. Por eso se usa la mediana de sus distancias en todos los años, $d_c$. Así la exposición no cambia en el tiempo.
+\item \textbf{Umbral.} $\cerca_c = 1[d_c < 15\text{ km}]$.
+\end{enumerate}
+
+El umbral de 15 km se eligió con datos de 2014--2019, antes del auge. En ese periodo, el porcentaje de trabajadores en minería es mucho mayor cerca de las minas y baja con la distancia. A partir de 15 km, la diferencia con los pueblos a más de 50 km es menor a 1 punto porcentual. El umbral marca entonces la distancia hasta la cual la minería tiene un peso visible en el empleo local.
+
+Las minas de cobre y polimetálicas se tratan igual, con sus propios registros previos a 2014 ($\cerca^{Cu}_c$ y $\cerca^{Poli}_c$).
+
+\paragraph{Fuentes.} \citet{aragon2013} usan la distancia a una mina en el Perú con la ENAHO. \citet{kotsadam2016} y \citet{berman2017} usan la distancia a minas en África. \citet{chavez2023} usa una clasificación de distritos mineros en el Perú.
+
+\subsection{Choque: precio real del oro}
+
+El choque se construye así:
+\begin{enumerate}
+\item precio mensual del oro en dólares por onza;
+\item deflactado con el índice de precios al consumidor de Estados Unidos \citep{bls_cpi};
+\item promedio de los 12 meses anteriores al mes de la entrevista;
+\item logaritmo del promedio.
+\end{enumerate}
+
+Se usan los 12 meses anteriores por dos razones. La primera es que el empleo tarda en responder al precio. La segunda es que la ENAHO pregunta por el trabajo y los ingresos de periodos recientes, y un promedio reduce el efecto de cambios de corto plazo en el precio.
+
+El precio del oro se determina en el mercado mundial. El Perú produce una fracción pequeña del oro mundial \citep{usgs2026}. Por eso es razonable suponer que lo que pasa en los pueblos estudiados no afecta el precio. Este supuesto es necesario, y es insuficiente por sí solo para identificar $\beta$ (sección~\ref{sec:supuestos}).
+
+\paragraph{Fuentes.} \citet{dube2013}, \citet{berman2017} y \citet{allcott2018} usan precios internacionales de materias primas como choques locales. \citet{black2005} estudian el auge y la caída del carbón en Estados Unidos.
+
+\subsection{El término de interés}
+
+El término $\cerca_c \times L^{Au}_{mt}$ es cero para los pueblos lejanos. Para los cercanos es igual al logaritmo del precio. Los efectos fijos eliminan el promedio de cada pueblo y los cambios comunes a todos los pueblos de una provincia. Lo que queda es la variación de la diferencia entre cercanos y lejanos a lo largo del tiempo. $\beta$ mide cuánto de esa variación sigue al precio del oro.
+
+\subsection{Efectos fijos}
+
+Cada efecto fijo elimina una fuente de diferencias que podría confundirse con el efecto del precio:
+\begin{itemize}
+\item \textbf{Centro poblado ($\alpha_c$).} Elimina las diferencias permanentes entre pueblos, como la geografía, la tradición minera o la distancia a la capital. Se usa el centro poblado porque se repite entre años; los conglomerados cambian de un año a otro.
+\item \textbf{Provincia por año ($\delta_{pt}$).} Elimina los cambios de cada año que afectan por igual a toda la provincia, como el gasto del gobierno regional o una sequía. Con este efecto fijo, la comparación entre cercanos y lejanos se hace siempre dentro de la misma provincia y el mismo año.
+\item \textbf{Área por año ($\lambda_{a(c)t}$).} Elimina los cambios de cada año que afectan de forma distinta a las zonas urbanas y rurales. Se incluye porque los pueblos cercanos son más urbanos (74.5\% contra 61\%).
+\item \textbf{Año por mes ($\mu_{tm}$).} Elimina las variaciones de cada mes comunes a todo el país, como la estacionalidad agrícola. También absorbe el efecto directo del precio, que es el mismo para todos. Por eso el modelo no estima el efecto del precio sobre los pueblos lejanos.
+\end{itemize}
+
+\paragraph{Fuentes.} \citet[cap.~10]{wooldridge2010}, \citet[sec.~5.1]{angrist2009} y \citet[cap.~8]{cunningham2021}.
+
+\subsection{Controles}
+
+El modelo incluye dos tipos de control. Ambos tienen la misma forma que el término de interés: una exposición fija multiplicada por un precio.
+\begin{enumerate}
+\item \textbf{Otros metales.} Cercanía a minas de cobre y polimetálicas, multiplicada por el logaritmo de su precio real. El precio polimetálico es el promedio simple de los logaritmos de los precios del zinc, el plomo y la plata. Estos controles evitan atribuir al oro el efecto de otros metales en pueblos cercanos a varios tipos de mina. La plata sigue de cerca al oro, así que conviene revisar la correlación entre el precio polimetálico y el del oro antes de fijar este control.
+\item \textbf{Café y cacao.} Participación de cada cultivo en la superficie agrícola del distrito según el CENAGRO 2012, multiplicada por el logaritmo de su precio real. Estos precios subieron mucho en 2024--2025, al mismo tiempo que el oro, y varias zonas auríferas los producen.
+\end{enumerate}
+
+El modelo no incluye covariables individuales como la edad, la educación o el sexo. El auge puede cambiar quién vive en el pueblo y esas variables pueden ser ellas mismas un resultado del auge. Controlar por ellas puede sesgar $\beta$. Este problema se conoce como el de los malos controles.
+
+Todas las exposiciones de los controles se miden antes del periodo de estudio, por la misma razón.
+
+\paragraph{Fuentes.} Sobre malos controles: \citet[sec.~3.2.3]{angrist2009}. Sobre controles de otras exposiciones en diseños \emph{shift-share}: \citet{goldsmith2020} y \citet{borusyak2025}. \citet{dube2013} usan la misma forma de control para el café y el petróleo.
+
+\subsection{Variables de resultado}
+
+\begin{enumerate}
+\item \textbf{Sector de la ocupación principal.} Ocho variables binarias: agricultura; minería metálica (CIIU 07); manufactura (C); construcción (F); comercio (G); alojamiento y restaurantes (I); sector público (O, P, Q); otros sectores. Cada persona pertenece a un solo sector, así que los ocho coeficientes suman cero.
+\item \textbf{Informalidad del empleo}, según la definición del INEI. Se estima para todos los ocupados y para los ocupados fuera de la minería.
+\item \textbf{Salario.} 100 por el logaritmo del ingreso real por hora, entre trabajadores que no trabajan en minería.
+\item \textbf{Horas semanales de trabajo.}
+\end{enumerate}
+
+\paragraph{Fuentes.} Sobre por qué un auge de un sector mueve trabajadores entre sectores: \citet{corden1982}. Sobre cómo se ajustan los salarios, los precios y la población en un mercado laboral local: \citet{roback1982} y \citet{moretti2011}. Sobre los efectos locales de la minería en el Perú: \citet{aragon2013} y \citet{loayza2016}.
+
+\subsection{Estimación}
+
+El modelo se estima por mínimos cuadrados ordinarios ponderados con el factor de expansión de personas de la ENAHO. Para las variables binarias el modelo es de probabilidad lineal: el coeficiente se lee directamente como un cambio en la probabilidad.
+
+Se usa el modelo de probabilidad lineal por tres razones:
+\begin{enumerate}
+\item con muchos efectos fijos, los modelos logit y probit tienen problemas de estimación;
+\item los coeficientes son fáciles de leer;
+\item los ocho sectores suman uno, y el modelo lineal mantiene esa propiedad.
+\end{enumerate}
+
+\paragraph{Fuentes.} Sobre el modelo de probabilidad lineal: \citet[sec.~3.4.2]{angrist2009}. Sobre cuándo ponderar: \citet{solon2015}. Sobre la estimación con muchos efectos fijos: \citet{berge2018}.
+
+\subsection{Inferencia}\label{sec:inferencia}
+
+Los errores de pueblos cercanos entre sí pueden estar correlacionados, porque comparten minas, mercados y caminos. Por eso los errores estándar se agrupan por \textbf{zona minera}. Una zona reúne las minas de oro que están a menos de 20 km unas de otras, encadenadas: si la mina A está a menos de 20 km de B, y B a menos de 20 km de C, las tres forman una zona. Cada centro poblado pertenece a la zona de su mina más cercana. Hay 91 zonas.
+
+Con 91 grupos de tamaños muy distintos, los errores estándar agrupados convencionales pueden ser demasiado pequeños. Por eso los valores $p$ se calculan con \emph{wild cluster bootstrap}, con pesos de Rademacher y 9\,999 repeticiones.
+
+Hay un límite que el agrupamiento no resuelve. Todos los pueblos cercanos reciben el mismo choque. Si otro factor afecta a todos los pueblos cercanos en los mismos años que el precio, sus errores estarán correlacionados aunque pertenezcan a zonas distintas \citep{adao2019}. Esto es un problema de identificación (sección~\ref{sec:supuestos}). Una forma de evaluarlo es repetir la estimación con minas ficticias ubicadas en otros lugares y comparar \citep{borusyak2023}. Ese ejercicio forma parte de las pruebas de robustez.
+
+\paragraph{Fuentes.} Sobre errores agrupados: \citet{cameron2015}, \citet{abadie2023} y \citet{mackinnon2023}. Sobre \emph{wild cluster bootstrap}: \citet{cameron2008} y \citet{roodman2019}. Sobre errores con correlación espacial: \citet{conley1999}. Sobre inferencia en diseños \emph{shift-share}: \citet{adao2019}.
+
+\subsection{Pruebas múltiples}\label{sec:multiples}
+
+El estudio estima muchos coeficientes. Si se prueban 20 hipótesis al 5\%, se espera que una salga significativa por azar. Para controlar este problema se definen dos familias de hipótesis:
+\begin{enumerate}
+\item \textbf{Familia principal:} la prueba conjunta de reasignación entre sectores, la informalidad total y el salario de los no mineros.
+\item \textbf{Familia de sectores:} los ocho coeficientes por sector.
+\end{enumerate}
+
+La prueba conjunta de reasignación pregunta si $\beta$ es cero en todos los sectores a la vez. Como los ocho coeficientes suman cero, se prueban siete. Para obtener la covarianza entre ecuaciones se apilan las ocho bases (una por sector) y se estima un solo modelo con todas las variables interactuadas con el sector, con errores agrupados por zona.
+
+Dentro de cada familia los valores $p$ se ajustan con el procedimiento de \citet{benjamini1995}, que controla la proporción esperada de falsos descubrimientos.
+
+\paragraph{Fuentes.} \citet{benjamini1995} y \citet{anderson2008}. Sobre la estimación conjunta de varias ecuaciones: \citet[cap.~7]{wooldridge2010}.
+
+%======================================================================
+\section{Supuestos de identificación}\label{sec:supuestos}
+%======================================================================
+
+Esta sección enumera los supuestos que se necesitan para que $\beta$ mida un efecto causal. La evaluación de cada supuesto se hace en otro documento.
+
+\paragraph{S1. La diferencia entre cercanos y lejanos no sigue al precio por otras razones.} Sin el efecto del precio del oro, la diferencia entre pueblos cercanos y lejanos de una misma provincia no subiría ni bajaría junto con el precio. Es el supuesto central. En la notación de la ecuación~\eqref{eq:principal}, después de quitar los efectos fijos, el error no está correlacionado con $\cerca_c \times L^{Au}_{mt}$.
+
+Este supuesto es una versión de las tendencias paralelas. Basta con que las tendencias de cercanos y lejanos no se separen \emph{al mismo ritmo que el precio}. Dos situaciones lo violarían:
+\begin{itemize}
+\item otro factor cambió en los pueblos cercanos en los mismos años que el precio, por ejemplo una política dirigida a zonas mineras;
+\item los pueblos cercanos ya tenían una tendencia distinta. Como el precio real sube casi en línea recta en el periodo, una tendencia distinta se confunde fácilmente con el efecto del precio.
+\end{itemize}
+
+\paragraph{S2. El precio no depende de los pueblos estudiados.} Lo que ocurre en estos pueblos no mueve el precio mundial del oro. Este supuesto es razonable. Con un solo choque, sin embargo, es insuficiente: aunque el precio sea exógeno, $\beta$ estará sesgado si S1 no se cumple \citep{goldsmith2020}.
+
+\paragraph{S3. Los pueblos lejanos sirven como comparación.} $\beta$ es la respuesta de los cercanos menos la respuesta de los lejanos. Si el auge también afecta a los lejanos, por ejemplo porque sus trabajadores migran a las minas, $\beta$ mide la suma de los dos efectos. Los anillos de distancia (sección~\ref{sec:anillos}) ayudan a ver si los pueblos a 15--30 km también responden.
+
+\paragraph{S4. Forma de la respuesta.} El modelo supone que la respuesta es lineal en el logaritmo del precio, que depende del precio de los últimos 12 meses y que es igual en todo el periodo. El estudio de eventos y la prueba de linealidad evalúan este supuesto.
+
+\paragraph{S5. Medición.} El sector y la informalidad se miden con lo que declara el entrevistado. Si la proporción de trabajadores mineros que no declara su actividad cambia con el precio, $\beta$ estará sesgado.
+
+\paragraph{Fuentes.} Sobre tendencias paralelas y su evaluación: \citet{roth2023} y \citet{rambachan2023}. Sobre identificación en diseños \emph{shift-share} con un choque: \citet{goldsmith2020}. Sobre exposición no aleatoria a choques exógenos: \citet{borusyak2023}. Sobre efectos sobre el grupo de comparación: \citet{butts2023}.
+
+%======================================================================
+\section{Qué promedia \texorpdfstring{$\beta$}{beta}}\label{sec:pesos}
+%======================================================================
+
+Esta sección explica de dónde salen los pesos del cuadro~\ref{tab:pesos}.
+
+Según el teorema de Frisch--Waugh--Lovell, $\hat\beta$ es igual al coeficiente de una regresión simple de $Y$ sobre el término de interés después de quitarle a ambos los efectos fijos y los controles:
+\begin{equation}
+\hat\beta = \frac{\sum_i w_i\, \tilde D_i\, \tilde Y_i}{\sum_i w_i\, \tilde D_i^2},
+\end{equation}
+donde $w_i$ es el factor de expansión, $D_i = \cerca_c \times L^{Au}_{mt}$, y la tilde indica la variable sin los efectos fijos. Si se ignoran los controles y la muestra está balanceada, el término sin efectos fijos es aproximadamente
+\begin{equation}
+\tilde D_i \approx \big(\cerca_c - \bar C_p\big)\big(L^{Au}_{mt} - \bar L\big),
+\end{equation}
+donde $\bar C_p$ es la proporción de pueblos cercanos en la provincia y $\bar L$ es el promedio del precio en el periodo.
+
+Suponga que cada provincia y cada mes tiene su propio efecto, $b_{pmt}$. Entonces $\hat\beta$ es aproximadamente un promedio de esos efectos con pesos proporcionales a
+\begin{equation}
+\omega_{pmt} \;\propto\; N_p\,\bar C_p\,(1-\bar C_p)\,\big(L^{Au}_{mt}-\bar L\big)^2,
+\end{equation}
+donde $N_p$ es la población de la provincia según los factores de expansión. Los pesos dicen lo siguiente:
+\begin{itemize}
+\item $N_p$: las provincias más pobladas pesan más.
+\item $\bar C_p(1-\bar C_p)$: pesan más las provincias con mitad de pueblos cercanos y mitad de lejanos. Una provincia con casi todos sus pueblos cercanos aporta poca comparación.
+\item $(L^{Au}_{mt}-\bar L)^2$: pesan más los meses con precios lejos del promedio. En el periodo, eso significa 2025 y, en menor medida, 2015--2019.
+\end{itemize}
+
+Los pesos son siempre positivos en este diseño. Eso se debe a que todos los pueblos cercanos reciben el mismo choque y los lejanos nunca lo reciben. \citet{chaisemartin2020} muestran que aparecen pesos negativos cuando los grupos reciben el tratamiento en momentos distintos y unos tratados sirven de comparación para otros. En este diseño todos los tratados reciben el tratamiento al mismo tiempo. El riesgo principal de este diseño está en la dinámica de la respuesta: si la respuesta depende de los precios de varios años anteriores, el modelo con un solo término la resume mal \citep{jaeger2018,schmidheiny2023}. El estudio de eventos sirve para detectarlo.
+
+El cuadro~\ref{tab:pesos} muestra la parte temporal de los pesos. Se recomienda reportar también la parte provincial, $N_p\,\bar C_p(1-\bar C_p)$, para cada provincia.
+
+\paragraph{Fuentes.} \citet{angrist1998}, \citet{gibbons2019} y \citet{sloczynski2022} derivan los pesos implícitos de una regresión con efectos heterogéneos. \citet{chaisemartin2023} los revisan para diferencias en diferencias.
+
+%======================================================================
+\section{Modelos auxiliares}\label{sec:auxiliares}
+%======================================================================
+
+\subsection{Estudio de eventos}\label{sec:eventos}
+
+Se reemplaza el término de interés por la cercanía multiplicada por indicadores de cada año, con 2019 como base:
+\begin{equation}
+Y_{icpmt} = \sum_{k\neq 2019} \theta_k\,\big(\cerca_c \times 1[t=k]\big) + \text{controles} + \alpha_c + \delta_{pt} + \lambda_{a(c)t} + \mu_{tm} + \varepsilon_{icpmt}.
+\end{equation}
+
+$\theta_k$ es la diferencia entre cercanos y lejanos en el año $k$, comparada con 2019. Si el modelo principal es correcto, $\theta_k$ debe seguir la trayectoria del precio: $\theta_k \approx \beta\,(\bar L_k - \bar L_{2019})$. Se grafican los $\theta_k$ junto con la trayectoria del precio escalada por $\hat\beta$.
+
+En este diseño no se espera que los coeficientes anteriores a un año determinado sean cero. El precio cambia en todos los años, de modo que no existe un periodo previo sin tratamiento. La prueba consiste en comparar la forma de $\theta_k$ con la forma del precio. Si la diferencia entre cercanos y lejanos crece de forma continua aunque el precio baje (por ejemplo en 2021--2022), hay indicios de una tendencia distinta a la del precio.
+
+\paragraph{Fuentes.} \citet{freyaldenhoven2019}, \citet{miller2023} y \citet{schmidheiny2023}. \citet{schmidheiny2023} tratan los estudios de eventos con tratamientos de distinta intensidad.
+
+\subsection{Prueba de linealidad}\label{sec:linealidad}
+
+Se agrega el término $\cerca_c \times L^{Au}_{mt} \times 1[t\geq 2024]$ a la ecuación~\eqref{eq:principal}. Su coeficiente mide si la respuesta al precio fue distinta durante el auge reciente. Si es cero, la respuesta es la misma en todo el periodo.
+
+\subsection{Anillos de distancia}\label{sec:anillos}
+
+Se reemplaza $\cerca_c$ por indicadores de distancia: 0--5 km, 5--15 km y 15--30 km. El grupo de referencia son los pueblos a más de 30 km:
+\begin{equation}
+Y_{icpmt} = \sum_{r} \beta_r\,\big(1[d_c \in r] \times L^{Au}_{mt}\big) + \text{controles} + \text{efectos fijos} + \varepsilon_{icpmt}.
+\end{equation}
+Se espera que $\beta_r$ disminuya con la distancia. El anillo de 15--30 km sirve para ver si los pueblos clasificados como lejanos en el modelo principal también responden (supuesto S3).
+
+\paragraph{Fuentes.} \citet{aragon2013} y \citet{kotsadam2016} usan anillos de distancia a minas. \citet{butts2023} trata la estimación con efectos sobre zonas vecinas.
+
+\subsection{Heterogeneidad}\label{sec:heterogeneidad}
+
+Se estiman dos interacciones definidas de antemano:
+\begin{enumerate}
+\item \textbf{Tipo de yacimiento:} $\cerca_c \times L^{Au}_{mt} \times \mathit{Aluvial}_c$, donde $\mathit{Aluvial}_c$ indica que la mina de oro más cercana es aluvial.
+\item \textbf{Edad y sexo:} $\cerca_c \times L^{Au}_{mt} \times \mathit{HombreJoven}_i$, donde $\mathit{HombreJoven}_i$ indica a los hombres de 14 a 29 años.
+\end{enumerate}
+En cada caso se agregan también los términos de menor orden que corresponden. Se reporta el efecto en cada grupo y la prueba de que la diferencia es cero.
+
+La segunda interacción usa una característica de la persona. Si el auge atrae hombres jóvenes, la composición de ese grupo cambia. La diferencia entre grupos mezcla entonces la respuesta de las personas con el cambio de composición. Hay que leerla con esa reserva.
+
+\subsection{Placebo}
+
+Se estima el efecto del precio del oro en pueblos cercanos a minas de cobre o polimetálicas que no están cerca de minas de oro. Si el mecanismo es la minería de oro, ese efecto debe ser cercano a cero. Un efecto grande indicaría que el término de interés capta algo común a las zonas mineras en general.
+
+\paragraph{Fuentes.} Sobre pruebas placebo y análisis complementarios: \citet{athey2017}.
+
+%======================================================================
+\section{Implementación}\label{sec:implementacion}
+%======================================================================
+
+Los pasos para construir y estimar el modelo son:
+\begin{enumerate}
+\item Seleccionar en GEOCATMIN las minas y proyectos de cada metal con fecha de campo anterior a 2014.
+\item Unir los hogares de la ENAHO con sus coordenadas y su código de centro poblado (módulo 100).
+\item Calcular la distancia de cada hogar a la mina más cercana de cada metal y tomar la mediana por centro poblado.
+\item Formar las zonas mineras con las minas de oro a menos de 20 km entre sí.
+\item Construir el precio real de 12 meses previos para cada mes de entrevista.
+\item Construir las variables de resultado y restringir la muestra a las provincias con pueblos cercanos y lejanos.
+\item Estimar la ecuación~\eqref{eq:principal} y calcular los valores $p$ con \emph{wild cluster bootstrap}.
+\item Estimar los modelos auxiliares y aplicar la corrección por pruebas múltiples.
+\end{enumerate}
+
+En R, la estimación principal y el estudio de eventos pueden escribirse con el paquete \texttt{fixest} \citep{berge2018}:
+\begin{verbatim}
+library(fixest)
+m <- feols(mineria ~ cerca:ln_p_au + cerca_cu:ln_p_cu + cerca_poli:ln_p_poli +
+             s_cafe:ln_p_cafe + s_cacao:ln_p_cacao |
+             ccpp + provincia^anio + area^anio + anio^mes,
+           data = d, weights = ~fac500a, cluster = ~zona)
+
+ev <- feols(mineria ~ i(anio, cerca, ref = 2019) + cerca_cu:ln_p_cu +
+              cerca_poli:ln_p_poli + s_cafe:ln_p_cafe + s_cacao:ln_p_cacao |
+              ccpp + provincia^anio + area^anio + anio^mes,
+            data = d, weights = ~fac500a, cluster = ~zona)
+\end{verbatim}
+El \emph{wild cluster bootstrap} puede calcularse con \texttt{boottest} en Stata \citep{roodman2019} o con su versión en R, \texttt{fwildclusterboot}. Antes de usarlo conviene revisar en la documentación cómo trata los efectos fijos y los pesos.
+
+%======================================================================
+\section{Decisiones pendientes}\label{sec:pendientes}
+%======================================================================
+
+Las siguientes decisiones están abiertas o requieren verificación antes de estimar:
+\begin{enumerate}
+\item \textbf{Control de café y cacao.} Depende de obtener las participaciones de cultivo del CENAGRO 2012 y precios mensuales de ambos productos.
+\item \textbf{Población del salario.} Está propuesto medir el salario solo entre no mineros. Falta confirmarlo.
+\item \textbf{Ventana de precios en 2014.} La serie de precios disponible empieza en enero de 2014. Para las entrevistas de 2014 la ventana de 12 meses queda incompleta. Hay que agregar los precios de 2013.
+\item \textbf{Código de centro poblado en 2022.} En 2022 cada conglomerado tiene un solo código de centro poblado, y hay muchos menos centros poblados distintos que en los demás años. Hay que revisar si el INEI asignó a todo el conglomerado su centro poblado principal.
+\item \textbf{Registros de GEOCATMIN.} La base leída tiene menos registros que los indicados en la documentación previa. Hay que verificar que esté completa.
+\item \textbf{Precio polimetálico.} Revisar la correlación del precio de la plata con el del oro antes de fijar el control.
+\end{enumerate}
+
+%======================================================================
+\section{Guía de lectura}\label{sec:lectura}
+%======================================================================
+
+El orden sugerido va de lo general a lo específico.
+
+\begin{enumerate}
+\item \textbf{Diferencias en diferencias básicas.} \citet[cap.~5]{angrist2009}, \citet[cap.~9]{cunningham2021} y \citet[cap.~18]{huntington2021}. Explican el diseño con dos grupos y dos periodos y su versión con efectos fijos.
+\item \textbf{Diseños con intensidad de exposición.} \citet{card1992}, \citet{duflo2001} y \citet{acemoglu2004}. Son ejemplos clásicos de exposición continua y fácil de seguir.
+\item \textbf{Diseños \emph{shift-share}.} \citet{bartik1991} para el origen; \citet{goldsmith2020} para el caso con pocos choques, que es el de este estudio; \citet{borusyak2022} para el caso con muchos choques; \citet{borusyak2025} como guía práctica; \citet{adao2019} para la inferencia; \citet{borusyak2023} para la exposición no aleatoria; \citet{jaeger2018} para los choques que se repiten en el tiempo.
+\item \textbf{Tratamiento continuo y efectos heterogéneos.} \citet{chaisemartin2023} como revisión general; \citet{callaway2024} para el tratamiento continuo; \citet{chaisemartin2024} para tratamientos continuos que cambian en el tiempo; \citet{sloczynski2022} y \citet{gibbons2019} para los pesos implícitos.
+\item \textbf{Estudios de eventos y tendencias.} \citet{freyaldenhoven2019}, \citet{miller2023}, \citet{schmidheiny2023}, \citet{roth2023} y \citet{rambachan2023}.
+\item \textbf{Inferencia.} \citet{cameron2015} como guía; \citet{mackinnon2023} para la práctica actual; \citet{abadie2023} para elegir el nivel de agrupamiento; \citet{cameron2008} para el \emph{wild cluster bootstrap}.
+\item \textbf{Aplicaciones con precios de materias primas.} \citet{dube2013}, \citet{berman2017}, \citet{allcott2018} y \citet{black2005}.
+\item \textbf{Minería y economías locales en el Perú.} \citet{aragon2013}, \citet{loayza2016} y \citet{chavez2023}.
+\item \textbf{Teoría de mercados laborales locales.} \citet{corden1982}, \citet{roback1982} y \citet{moretti2011}.
+\end{enumerate}
+
+%======================================================================
+\begin{thebibliography}{99}
+\bibitem[Abadie et~al.(2023)]{abadie2023} Abadie, A., Athey, S., Imbens, G. W. y Wooldridge, J. M. (2023). When should you adjust standard errors for clustering? \emph{Quarterly Journal of Economics}, 138(1), 1--35.
+\bibitem[Acemoglu et~al.(2004)]{acemoglu2004} Acemoglu, D., Autor, D. H. y Lyle, D. (2004). Women, war, and wages: The effect of female labor supply on the wage structure at midcentury. \emph{Journal of Political Economy}, 112(3), 497--551.
+\bibitem[Adão et~al.(2019)]{adao2019} Adão, R., Kolesár, M. y Morales, E. (2019). Shift-share designs: Theory and inference. \emph{Quarterly Journal of Economics}, 134(4), 1949--2010.
+\bibitem[Allcott y Keniston(2018)]{allcott2018} Allcott, H. y Keniston, D. (2018). Dutch disease or agglomeration? The local economic effects of natural resource booms in modern America. \emph{Review of Economic Studies}, 85(2), 695--731.
+\bibitem[Anderson(2008)]{anderson2008} Anderson, M. L. (2008). Multiple inference and gender differences in the effects of early intervention. \emph{Journal of the American Statistical Association}, 103(484), 1481--1495.
+\bibitem[Angrist(1998)]{angrist1998} Angrist, J. D. (1998). Estimating the labor market impact of voluntary military service using Social Security data on military applicants. \emph{Econometrica}, 66(2), 249--288.
+\bibitem[Angrist y Pischke(2009)]{angrist2009} Angrist, J. D. y Pischke, J.-S. (2009). \emph{Mostly Harmless Econometrics: An Empiricist's Companion}. Princeton University Press.
+\bibitem[Aragón y Rud(2013)]{aragon2013} Aragón, F. M. y Rud, J. P. (2013). Natural resources and local communities: Evidence from a Peruvian gold mine. \emph{American Economic Journal: Economic Policy}, 5(2), 1--25.
+\bibitem[Athey e Imbens(2017)]{athey2017} Athey, S. e Imbens, G. W. (2017). The state of applied econometrics: Causality and policy evaluation. \emph{Journal of Economic Perspectives}, 31(2), 3--32.
+\bibitem[Bartik(1991)]{bartik1991} Bartik, T. J. (1991). \emph{Who Benefits from State and Local Economic Development Policies?} W. E. Upjohn Institute for Employment Research.
+\bibitem[Benjamini y Hochberg(1995)]{benjamini1995} Benjamini, Y. y Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. \emph{Journal of the Royal Statistical Society: Series B}, 57(1), 289--300.
+\bibitem[Bergé(2018)]{berge2018} Bergé, L. (2018). Efficient estimation of maximum likelihood models with multiple fixed-effects: The R package FENmlm. \emph{CREA Discussion Paper} 2018-13, Universidad de Luxemburgo.
+\bibitem[Berman et~al.(2017)]{berman2017} Berman, N., Couttenier, M., Rohner, D. y Thoenig, M. (2017). This mine is mine! How minerals fuel conflicts in Africa. \emph{American Economic Review}, 107(6), 1564--1610.
+\bibitem[Black et~al.(2005)]{black2005} Black, D., McKinnish, T. y Sanders, S. (2005). The economic impact of the coal boom and bust. \emph{Economic Journal}, 115(503), 449--476.
+\bibitem[BLS(2026)]{bls_cpi} U.S. Bureau of Labor Statistics (2026). Consumer Price Index for All Urban Consumers: All Items in U.S. City Average (CPIAUCSL). Obtenido de FRED, Federal Reserve Bank of St. Louis.
+\bibitem[Borusyak y Hull(2023)]{borusyak2023} Borusyak, K. y Hull, P. (2023). Nonrandom exposure to exogenous shocks. \emph{Econometrica}, 91(6), 2155--2185.
+\bibitem[Borusyak et~al.(2022)]{borusyak2022} Borusyak, K., Hull, P. y Jaravel, X. (2022). Quasi-experimental shift-share research designs. \emph{Review of Economic Studies}, 89(1), 181--213.
+\bibitem[Borusyak et~al.(2025)]{borusyak2025} Borusyak, K., Hull, P. y Jaravel, X. (2025). A practical guide to shift-share instruments. \emph{Journal of Economic Perspectives}, 39(1), 181--204.
+\bibitem[Butts(2023)]{butts2023} Butts, K. (2023). Difference-in-differences estimation with spatial spillovers. Documento de trabajo, arXiv:2105.03737.
+\bibitem[Callaway et~al.(2024)]{callaway2024} Callaway, B., Goodman-Bacon, A. y Sant'Anna, P. H. C. (2024). Difference-in-differences with a continuous treatment. \emph{NBER Working Paper} 32117. También arXiv:2107.02637.
+\bibitem[Cameron et~al.(2008)]{cameron2008} Cameron, A. C., Gelbach, J. B. y Miller, D. L. (2008). Bootstrap-based improvements for inference with clustered errors. \emph{Review of Economics and Statistics}, 90(3), 414--427.
+\bibitem[Cameron y Miller(2015)]{cameron2015} Cameron, A. C. y Miller, D. L. (2015). A practitioner's guide to cluster-robust inference. \emph{Journal of Human Resources}, 50(2), 317--372.
+\bibitem[Card(1992)]{card1992} Card, D. (1992). Using regional variation in wages to measure the effects of the federal minimum wage. \emph{Industrial and Labor Relations Review}, 46(1), 22--37.
+\bibitem[de~Chaisemartin y D'Haultfœuille(2020)]{chaisemartin2020} de Chaisemartin, C. y D'Haultfœuille, X. (2020). Two-way fixed effects estimators with heterogeneous treatment effects. \emph{American Economic Review}, 110(9), 2964--2996.
+\bibitem[de~Chaisemartin y D'Haultfœuille(2023)]{chaisemartin2023} de Chaisemartin, C. y D'Haultfœuille, X. (2023). Two-way fixed effects and differences-in-differences with heterogeneous treatment effects: A survey. \emph{Econometrics Journal}, 26(3), C1--C30.
+\bibitem[de~Chaisemartin et~al.(2024)]{chaisemartin2024} de Chaisemartin, C., D'Haultfœuille, X., Pasquier, F., Sow, D. y Vazquez-Bare, G. (2024). Difference-in-differences for continuous treatments and instruments with stayers. Documento de trabajo, arXiv:2201.06898.
+\bibitem[Chávez(2023)]{chavez2023} Chávez, C. (2023). Mining presence and domestic violence: Evidence from Peru. Documento de trabajo, SSRN 4364471.
+\bibitem[Conley(1999)]{conley1999} Conley, T. G. (1999). GMM estimation with cross sectional dependence. \emph{Journal of Econometrics}, 92(1), 1--45.
+\bibitem[Corden y Neary(1982)]{corden1982} Corden, W. M. y Neary, J. P. (1982). Booming sector and de-industrialisation in a small open economy. \emph{Economic Journal}, 92(368), 825--848.
+\bibitem[Cunningham(2021)]{cunningham2021} Cunningham, S. (2021). \emph{Causal Inference: The Mixtape}. Yale University Press.
+\bibitem[Dube y Vargas(2013)]{dube2013} Dube, O. y Vargas, J. F. (2013). Commodity price shocks and civil conflict: Evidence from Colombia. \emph{Review of Economic Studies}, 80(4), 1384--1421.
+\bibitem[Duflo(2001)]{duflo2001} Duflo, E. (2001). Schooling and labor market consequences of school construction in Indonesia: Evidence from an unusual policy experiment. \emph{American Economic Review}, 91(4), 795--813.
+\bibitem[Freyaldenhoven et~al.(2019)]{freyaldenhoven2019} Freyaldenhoven, S., Hansen, C. y Shapiro, J. M. (2019). Pre-event trends in the panel event-study design. \emph{American Economic Review}, 109(9), 3307--3338.
+\bibitem[Gibbons et~al.(2019)]{gibbons2019} Gibbons, C. E., Suárez Serrato, J. C. y Urbancic, M. B. (2019). Broken or fixed effects? \emph{Journal of Econometric Methods}, 8(1), 20170002.
+\bibitem[Goldsmith-Pinkham et~al.(2020)]{goldsmith2020} Goldsmith-Pinkham, P., Sorkin, I. y Swift, H. (2020). Bartik instruments: What, when, why, and how. \emph{American Economic Review}, 110(8), 2586--2624.
+\bibitem[Huntington-Klein(2021)]{huntington2021} Huntington-Klein, N. (2021). \emph{The Effect: An Introduction to Research Design and Causality}. Chapman and Hall/CRC.
+\bibitem[INEI(2021)]{inei2021} Instituto Nacional de Estadística e Informática (2021). \emph{Encuesta Nacional de Hogares: Ficha técnica 2021}. Lima: INEI.
+\bibitem[Jaeger et~al.(2018)]{jaeger2018} Jaeger, D. A., Ruist, J. y Stuhler, J. (2018). Shift-share instruments and the impact of immigration. \emph{NBER Working Paper} 24285.
+\bibitem[Kotsadam y Tolonen(2016)]{kotsadam2016} Kotsadam, A. y Tolonen, A. (2016). African mining, gender, and local employment. \emph{World Development}, 83, 325--339.
+\bibitem[Loayza y Rigolini(2016)]{loayza2016} Loayza, N. y Rigolini, J. (2016). The local impact of mining on poverty and inequality: Evidence from the commodity boom in Peru. \emph{World Development}, 84, 219--234.
+\bibitem[MacKinnon et~al.(2023)]{mackinnon2023} MacKinnon, J. G., Nielsen, M. Ø. y Webb, M. D. (2023). Cluster-robust inference: A guide to empirical practice. \emph{Journal of Econometrics}, 232(2), 272--299.
+\bibitem[Miller(2023)]{miller2023} Miller, D. L. (2023). An introductory guide to event study models. \emph{Journal of Economic Perspectives}, 37(2), 203--230.
+\bibitem[Moretti(2011)]{moretti2011} Moretti, E. (2011). Local labor markets. En O. Ashenfelter y D. Card (eds.), \emph{Handbook of Labor Economics}, vol. 4B, 1237--1313. Elsevier.
+\bibitem[Rambachan y Roth(2023)]{rambachan2023} Rambachan, A. y Roth, J. (2023). A more credible approach to parallel trends. \emph{Review of Economic Studies}, 90(5), 2555--2591.
+\bibitem[Roback(1982)]{roback1982} Roback, J. (1982). Wages, rents, and the quality of life. \emph{Journal of Political Economy}, 90(6), 1257--1278.
+\bibitem[Roodman et~al.(2019)]{roodman2019} Roodman, D., MacKinnon, J. G., Nielsen, M. Ø. y Webb, M. D. (2019). Fast and wild: Bootstrap inference in Stata using boottest. \emph{Stata Journal}, 19(1), 4--60.
+\bibitem[Roth et~al.(2023)]{roth2023} Roth, J., Sant'Anna, P. H. C., Bilinski, A. y Poe, J. (2023). What's trending in difference-in-differences? A synthesis of the recent econometrics literature. \emph{Journal of Econometrics}, 235(2), 2218--2244.
+\bibitem[Schmidheiny y Siegloch(2023)]{schmidheiny2023} Schmidheiny, K. y Siegloch, S. (2023). On event studies and distributed-lags in two-way fixed effects models: Identification, equivalence, and generalization. \emph{Journal of Applied Econometrics}, 38(5), 695--713.
+\bibitem[Słoczyński(2022)]{sloczynski2022} Słoczyński, T. (2022). Interpreting OLS estimands when treatment effects are heterogeneous: Smaller groups get larger weights. \emph{Review of Economics and Statistics}, 104(3), 501--509.
+\bibitem[Solon et~al.(2015)]{solon2015} Solon, G., Haider, S. J. y Wooldridge, J. M. (2015). What are we weighting for? \emph{Journal of Human Resources}, 50(2), 301--316.
+\bibitem[USGS(2026)]{usgs2026} U.S. Geological Survey (2026). \emph{Mineral Commodity Summaries 2026: Gold}. Reston, VA: USGS.
+\bibitem[Wooldridge(2010)]{wooldridge2010} Wooldridge, J. M. (2010). \emph{Econometric Analysis of Cross Section and Panel Data} (2.\textsuperscript{a} ed.). MIT Press.
+\end{thebibliography}
+
+\end{document}
