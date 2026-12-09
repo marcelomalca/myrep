@@ -16,6 +16,7 @@ guardan ni se imprimen (decisión F7).
 | `funciones.R` | Constantes, agrupación de sectores y errores estándar según el diseño muestral |
 | `01_base.R` | Construye la base distrito-año y la tabla de exposición |
 | `02_diagnostico.R` | Tablas `t1`–`t8` y gráficos `g1`–`g4` en `resultados/` |
+| `04_factibilidad_espacial.R` | Tablas `t13`–`t18`: coordenadas y centros poblados del módulo 100 en 2014–2025, minas previas a 2014 según la fecha de campo, gradiente del empleo minero, muestra cerca y lejos de minas de oro y EMD del modelo espacial. Descarga el módulo 100 y el IPC de EE.UU. a `cache/` |
 | `03_exploracion.R` | Tablas `t9`–`t12`: preguntas de institucionalidad del módulo 85 (disponibilidad, muestra y EMD) y hogares según su distancia a minas de oro, con las coordenadas del módulo 100. Descarga los microdatos a `cache/` (ignorada por git) |
 | `documento/estrategia_metodologica.{tex,pdf}` | Estrategia metodológica, problemas de estimación y limitaciones de los datos |
 | `datos_procesados/distrito_anio_factibilidad.{parquet,csv}` | 21,996 filas = 1,833 unidades distritales de 2014 × 12 años |
@@ -73,6 +74,10 @@ sin muestra tienen n = 0 y resultados vacíos.
   - errores agrupados por distrito.
 
   El gasto entra en logaritmo.
+- **F9. Minas previas a 2014 según la fecha de campo.** En el diseño espacial (`04`), una mina o proyecto es previo a 2014 si su `FECHA` (fecha de campo) es anterior a 2014; si falta, se usa `CREATIONDATE`. Con este criterio hay 375 minas y proyectos de oro previos a 2014, frente a 276 con la fecha de carga (`t14`). La base distrito-año (`01`) todavía usa la fecha de carga.
+- **F10. Exposición fija por centro poblado.** La distancia a la mina de oro más cercana se calcula para cada punto de conglomerado y año, y se fija por centro poblado (`ubigeo` + `codccpp`) como la mediana de sus distancias. La zona minera es la más frecuente. Las coordenadas de un mismo centro poblado cambian entre años (`t13`, `t18`): sin este paso, el 2% de centros poblados que cambian de "cerca" a "lejos" introduce variación espuria en el término cerca × precio.
+- **F11. Precio de la entrevista.** Promedio del precio real del oro (dólares de junio de 2019, deflactados con el IPC de EE.UU., serie CPIAUCSL de FRED) en los 12 meses previos al mes de la entrevista. La serie de precios empieza en enero de 2014, así que en 2014 la ventana es más corta. Octubre de 2025 no tiene IPC publicado y se omite de los promedios.
+- **F12. Modelo espacial para los EMD.** Ocupados de 14 años o más en provincias con centros poblados cerca y lejos; `cerca × ln(precio)` con efectos fijos de centro poblado, provincia × año, área × año y año × mes (este último absorbe el efecto común del precio, que varía dentro del año); ponderación con `fac500a`; errores agrupados por zona minera (minas de oro a menos de 20 km entre sí, enlace simple). Faltan los controles de cobre y polimetálicos por su propio precio.
 
 ## Resultados del diagnóstico
 
@@ -151,6 +156,13 @@ Los distritos de solo prospectos son además los más pobres. Los grupos no son
 comparables en niveles. El diseño de diferencias en diferencias lo tolera, pero
 hace indispensable revisar las tendencias previas y comparar dentro del mismo
 departamento.
+
+## Factibilidad del diseño espacial (`04_factibilidad_espacial.R`)
+
+- **Coordenadas (`t13`, `t18`).** Todos los hogares tienen coordenadas y código de centro poblado en 2014–2025. En 2014 son casi siempre por vivienda; de 2015 a 2023, un punto por conglomerado; en 2024–2025, un punto en el 82% de los conglomerados. Un mismo centro poblado varía en una mediana de 1.1 km entre años (4.9 km en el percentil 90).
+- **Gradiente del empleo minero, 2014–2019 (`t15`).** 19.0% a 0–2.5 km, 4.2% a 2.5–5 km, 2.3% a 5–7.5 km, 1.7% a 7.5–10 km, 2.0% a 10–15 km, 1.3% a 15–20 km, 1.0% a 20–30 km, 0.7% a 30–50 km y 0.4% a más de 50 km. El exceso sobre los pueblos lejanos cae por debajo de 1 punto a partir de 15 km.
+- **Muestra (`t16`).** Con un radio de 15 km: 81 provincias con centros poblados cerca y lejos, 91 zonas mineras, 96,839 ocupados cerca y 218,161 lejos; 1,784 centros poblados cerca, 1,103 de ellos observados en 2 años o más.
+- **EMD (`t17`), radio de 15 km, por cada punto logarítmico del precio real:** minería metálica 3.0 pp; agro 7.8 pp; manufactura 5.1; construcción 5.2; comercio 6.9; alojamiento y restaurantes 3.8; sector público 5.7; otros 5.3; informalidad 10.2 pp; salario por hora 17%. El precio real de la entrevista sube 0.20 en logaritmos entre 2022–23 y 2024–25: para ese auge, los EMD son la quinta parte (minería 0.6 pp, agro 1.6 pp, informalidad 2.0 pp, salario 3.4%). Excluir 2020–21 casi no cambia la precisión. Con 10 km la precisión es peor; con 20 km, parecida a la de 15 km.
 
 ## Conclusión provisional
 
