@@ -42,7 +42,7 @@ La estrategia preferida combina tres piezas:
 \item un diseño espacial dentro de cada distrito o provincia, basado en la distancia de cada centro poblado a minas de oro, en la línea de \citet{aragon2013}, posible porque la ENAHO publica las coordenadas del centro poblado;
 \item datos administrativos para la institucionalidad, porque las preguntas de opinión de la ENAHO solo son un sustituto parcial de la captura.
 \end{enumerate}
-Se detallan los problemas metodológicos, las limitaciones de los datos, los resultados nuevos que puede aportar el módulo 85 de la ENAHO y el análisis de la reasignación sectorial del empleo (enfermedad holandesa).
+El parámetro que se estima es el efecto de la \emph{exposición} al oro (la dotación registrada antes del periodo) cuando sube el precio, no el efecto de la actividad minera. La minería informal o ilegal se trata como un mecanismo, no como el tratamiento. Se detallan el marco teórico de los mecanismos, los problemas metodológicos ordenados por gravedad, las limitaciones de los datos, los resultados nuevos que puede aportar el módulo 85 de la ENAHO y el análisis de la reasignación sectorial del empleo (enfermedad holandesa).
 \end{abstract}
 
 \tableofcontents
@@ -118,6 +118,18 @@ El parámetro central es la semielasticidad diferencial
 \beta = \frac{\partial\, \mathbb{E}[Y_{it}\mid E_d=1]}{\partial \ln P_t} - \frac{\partial\, \mathbb{E}[Y_{it}\mid E_d=0]}{\partial \ln P_t},
 \end{equation}
 donde $Y_{it}$ es el resultado de la persona u hogar $i$ en el año $t$, $E_d$ la exposición de su distrito (o centro poblado) $d$ y $P_t$ el precio real del oro. Es un efecto local y relativo: los choques que afectan por igual a expuestos y no expuestos (por ejemplo, el efecto del oro en la economía nacional) quedan absorbidos por los efectos fijos de año.
+
+\subsection*{Qué se estima: el efecto de la exposición, no de la minería}
+$E_d$ mide dotación geológica registrada, no actividad. Por eso $\beta$ es un efecto de forma reducida, equivalente a una intención de tratamiento: el cambio en los resultados de los distritos con oro cuando sube el precio, sumando todos los canales (minería formal, minería informal o ilegal, canon, conflictos, contaminación, migración).
+
+Esta definición tiene tres ventajas:
+\begin{itemize}
+\item el tratamiento coincide con lo que miden los datos (GEOCATMIN registra yacimientos, no actividad);
+\item la exposición es anterior al periodo y nadie la elige en función del precio, a diferencia de la producción;
+\item que la minería informal no se observe deja de ser un error en el tratamiento: limita la explicación del efecto, no su estimación.
+\end{itemize}
+
+Tiene dos costos. El efecto es un promedio que incluye distritos expuestos sin actividad, así que será menor que el efecto de ``tener minería''. Y el resultado no autoriza a decir ``la minería informal causa $X$''. Esa afirmación exige el análisis de mecanismos de la sección~\ref{sec:teoria}.
 
 %==============================================================================
 \section{Catálogo de estrategias posibles}
@@ -232,7 +244,7 @@ Y tres desventajas:
 Lo veo como un complemento descriptivo para Madre de Dios, no como el diseño principal.
 
 \subsection{E7. Exposición geológica como variación exógena}
-Un yacimiento registrado antes de 2014 es, en parte, resultado del esfuerzo de exploración. Ese esfuerzo depende del acceso, de la presencia del Estado y del historial de conflictos, que también afectan los resultados.
+La capa de GEOCATMIN es un inventario estatal: todos sus registros vienen de un mismo proyecto del INGEMMET y se cargaron por lotes (sobre todo en 2012 y 2021). No hay indicios de que el precio induzca registros. El riesgo es otro: qué zonas cubrió el inventario, y la geografía de los depósitos (altura, lejanía, pobreza), que puede asociarse con tendencias distintas.
 
 Una alternativa es medir la exposición con la geología:
 \begin{itemize}
@@ -329,7 +341,7 @@ Propongo una estrategia en capas. Cada capa responde a una amenaza distinta, y l
   \item Casos de minas grandes con su producción anual.
   \item Primera etapa con el REINFO y el canon.
   \end{itemize}
-\item \textbf{Robustez de la exposición (E7):} misma estimación con exposición geológica.
+\item \textbf{Definición de la exposición.} Yacimientos registrados, clasificados por la fecha de campo (\texttt{FECHA}) y no por la de carga a la base (sección~\ref{sec:geocatmin}). Como alternativa principal de robustez, la exposición geológica (E7), que no depende de qué zonas cubrió el inventario.
 \end{enumerate}
 
 \subsection{Tratamiento de 2020--2021}
@@ -354,8 +366,72 @@ El precio relevante puede actuar con rezago. Los mineros informales responden en
 \end{itemize}
 
 %==============================================================================
+\section{Marco teórico, confusores y mecanismos}
+\label{sec:teoria}
+%==============================================================================
+
+\subsection{Los efectos negativos no requieren minería ilegal}
+Que el parámetro sea el efecto de la exposición no deja sin teoría a los resultados negativos, como más delincuencia o corrupción. La teoría cumple otra función: no exige medir directamente la minería ilegal, sino derivar predicciones distintas para cada mecanismo, que se pueden contrastar. Al menos cuatro mecanismos predicen efectos negativos, y solo uno pasa por la minería ilegal:
+
+\begin{enumerate}
+\item \textbf{Costo de oportunidad frente a rapacidad.} Si el auge eleva los ingresos legales, el costo de oportunidad del delito sube y la delincuencia baja \citep{becker1968}. Si eleva las rentas apropiables, la delincuencia y el conflicto suben \citep{dalbo2011}. \citet{dube2013} lo muestran con precios internacionales en Colombia: los auges de bienes intensivos en trabajo (café) reducen la violencia; los intensivos en capital (petróleo), la aumentan. El oro está en medio: el artesanal es intensivo en trabajo, pero sus rentas son fáciles de apropiar.
+\item \textbf{Renta fiscal.} El canon eleva los recursos municipales y, con ellos, los incentivos a la corrupción y la selección de peores políticos, sin necesidad de ninguna actividad ilegal \citep{brollo2013,caselli2013}.
+\item \textbf{Economía ilegal y captura.} La minería ilegal financia redes que capturan autoridades locales y debilitan la aplicación de la ley.
+\item \textbf{Migración y economía de efectivo.} La llegada de población y la circulación de efectivo aumentan los delitos contra la propiedad, también en zonas de minería formal.
+\end{enumerate}
+
+\begin{table}[H]
+\centering
+\caption{Predicciones de cada mecanismo para un alza del precio del oro}
+\label{tab:mecanismos}
+\small
+\begin{tabularx}{\textwidth}{@{}p{2.8cm}LLL@{}}
+\toprule
+Mecanismo & Dónde debe aparecer el efecto & Cuándo & Prueba \\
+\midrule
+Costo de oportunidad & Donde sube el ingreso legal; delincuencia baja & Inmediato & Signo del efecto según ingreso \\
+Rapacidad e ilegalidad & Depósitos aluviales y artesanales; delincuencia y corrupción suben & Meses & Aluvial vs.\ roca; REINFO; satélite \\
+Renta fiscal (canon) & También en distritos sin minas que reciben canon & Al menos un año de rezago & Distritos con canon y sin yacimientos \\
+Migración & Delitos contra la propiedad; cambia la composición por edad y sexo & Meses & Composición; no migrantes \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Confusores: se controlan}
+Son choques ajenos al oro que coinciden con el alza del precio:
+\begin{itemize}
+\item \textbf{precios agrícolas:} composición de cultivos del distrito antes del periodo (CENAGRO 2012) por el precio internacional de cada cultivo;
+\item \textbf{clima:} anomalías de lluvia y temperatura por distrito y año;
+\item \textbf{pandemia:} exceso de mortalidad por distrito (SINADEF) por año, y robustez sin 2020--2021;
+\item \textbf{precios de otros metales:} la exposición multimetálica de E3;
+\item \textbf{políticas regionales y crisis nacionales:} efectos fijos de departamento (o provincia) $\times$ año.
+\end{itemize}
+Si el coeficiente del oro casi no cambia al agregarlos, la confusión no era el problema.
+
+\subsection{Mecanismos: no se controlan, se separan}
+El empleo minero, el canon, la minería informal, los conflictos, la contaminación y la migración son caminos por los que actúa el propio precio. Usarlos como controles elimina parte del efecto que se quiere medir, y el coeficiente restante tampoco es un efecto directo limpio. Se separan con variaciones que encienden un canal y no otro:
+\begin{enumerate}
+\item \textbf{Canon frente a demanda local de trabajo.} El canon se reparte entre el distrito productor, la provincia, el departamento, el gobierno regional y las universidades. Hay distritos que reciben canon del oro sin tener minas: si el precio los afecta, el canal es fiscal.
+\item \textbf{Informal frente a formal.} Los depósitos aluviales y artesanales se explotan sobre todo de manera informal y no generan canon; los de roca de minería grande sí.
+\item \textbf{Tiempo de respuesta.} La minería informal responde en meses, el canon con al menos un año de rezago y la inversión formal en años.
+\item \textbf{Gradiente espacial.} La demanda laboral y la contaminación decaen con la distancia a la mina; el canon llega a todo el distrito por igual.
+\item \textbf{Contaminación.} Comparar hogares aguas abajo y aguas arriba de la mina, a la misma distancia \citep{aragon2016}.
+\item \textbf{Primera etapa de cada mediador.} Efecto del precio sobre las inscripciones en el REINFO, el canon, los conflictos, la deforestación y el empleo minero.
+\item \textbf{Migración.} Repetir las estimaciones con no migrantes, si la ENAHO permite identificarlos.
+\end{enumerate}
+La mediación formal (efectos directos controlados, \citealp{acharya2016}) exige que el mediador sea exógeno condicional en los controles, algo difícil de sostener aquí; se usaría solo como complemento.
+
+%==============================================================================
 \section{Problemas metodológicos de la estimación}
 %==============================================================================
+
+\paragraph{Orden de gravedad.} Los problemas se describen abajo en el orden en que aparecen en el diseño. Ordenados por gravedad (sesgo potencial, dirección conocida y posibilidad de corregirlo o comprobarlo), quedan así:
+\begin{itemize}
+\item \textbf{Graves:} el bloque temporal, que reúne la pandemia, el cambio de muestra de 2020--2021 y la poca variación del precio (problemas 2, 3 y 4); la exposición no aleatoria (5).
+\item \textbf{Moderados:} migración y composición (8), deflactores sin precios locales (9), percepciones como sustituto de la captura (11), efectos de derrame (7), canales que se mezclan (15), otros choques simultáneos (6) y la medición del empleo minero (10), que con el parámetro de exposición afecta solo a los mecanismos.
+\item \textbf{Manejables:} inferencia (13), tratamiento continuo con efectos heterogéneos (14), muchos resultados (12), validez externa (16) y representatividad (1), ya resuelta con microdatos y grupos.
+\end{itemize}
+Lo único que podría hacer inviable la estrategia es el bloque temporal. Por eso las prioridades son la comparación con distritos de otros metales y la extensión del panel a 2007--2013.
 
 \begin{enumerate}[leftmargin=*,label=\textbf{\arabic*.}]
 
@@ -387,7 +463,7 @@ El precio relevante puede actuar con rezago. Los mineros informales responden en
 \item \textbf{La exposición no es aleatoria.}
   \begin{itemize}
   \item Los distritos con oro son más rurales y más de sierra, y los de solo prospectos son además más pobres (sección~\ref{sec:balance}).
-  \item Que un yacimiento esté registrado depende del esfuerzo de exploración, ligado al acceso y a la presencia del Estado.
+  \item El registro proviene de un inventario estatal hecho por lotes; si el inventario priorizó zonas accesibles o con minería conocida, la exposición se asocia con esas características.
   \item Si esas características implican tendencias distintas (convergencia de la sierra rural, expansión de programas sociales, carreteras), el diseño las confunde con el efecto del precio.
   \end{itemize}
   Defensas: efectos fijos de departamento $\times$ año, controles de tendencias por región natural y ruralidad, exposición geológica, comparación con distritos de otros metales y estudio de eventos.
@@ -427,7 +503,7 @@ El precio relevante puede actuar con rezago. Los mineros informales responden en
   \item El mes de la entrevista importa (la minería aluvial es estacional).
   \item El ingreso de los independientes mineros es muy ruidoso.
   \end{itemize}
-  Defensas: incluir la ocupación secundaria, controlar por mes y preferir el gasto como medida de bienestar.
+  Defensas: incluir la ocupación secundaria, controlar por mes y preferir el gasto como medida de bienestar. Como el parámetro es el efecto de la exposición, este problema no afecta la estimación principal: afecta los resultados de empleo minero y la interpretación de los mecanismos.
 
 \item \textbf{Las percepciones como sustituto de la institucionalidad.}
   \begin{itemize}
@@ -477,9 +553,14 @@ El precio relevante puede actuar con rezago. Los mineros informales responden en
 \end{itemize}
 
 \subsection{GEOCATMIN (exposición)}
+\label{sec:geocatmin}
+Con el parámetro definido como efecto de la exposición, la limitación más seria de los datos (que ninguna fuente observe la minería informal o ilegal) deja de afectar la estimación principal: limita la explicación del efecto, no su medición. Las limitaciones que sí afectan la estimación son la falta de comparabilidad de la ENAHO en 2020--2021 y los errores de clasificación de GEOCATMIN. Hay dos verificaciones baratas y prioritarias: las coordenadas de la ENAHO en todos los años y la reclasificación con la fecha de campo.
+
 \begin{itemize}
 \item Es un catastro de yacimientos, no de producción. Que exista un yacimiento no implica que se explote ni cuánto.
-\item Los registros dependen del esfuerzo de exploración y de inventario del INGEMMET. Las fechas de registro no son las fechas de descubrimiento ni de inicio de operaciones.
+\item Es un inventario de un solo proyecto del INGEMMET, cargado por lotes. La fecha de carga (\texttt{CREATIONDATE}) es administrativa: no es la de descubrimiento ni la de inicio de operaciones.
+\item El corte ``antes de 2014'' se hizo con la fecha de carga. Unos 140 registros de oro cargados desde 2021 tienen fecha de campo (\texttt{FECHA}) de 2011--2013, así que se conocían antes de 2014 y quedaron mal clasificados. Hay que reclasificar con la fecha de campo.
+\item La categoría del productor (artesanal, pequeña, mediana, grande) existe casi solo en los registros cargados desde 2014.
 \item El tamaño y la ley de los depósitos no están disponibles de forma homogénea. Las categorías ``mina'', ``proyecto'', ``prospecto'' y ``ocurrencia'' mezclan tamaño y etapa.
 \item La minería informal e ilegal aluvial (por ejemplo, en la Amazonía) puede ocurrir donde no hay yacimientos registrados como mina.
 \end{itemize}
@@ -682,6 +763,7 @@ Distancia & Hogares & Conglomerados & Centros pobl. & Hogares & Conglomerados & 
 %==============================================================================
 
 \begin{enumerate}
+\item \textbf{Verificar las coordenadas} del módulo~100 en todos los años y \textbf{reclasificar GEOCATMIN} con la fecha de campo.
 \item \textbf{Construir la exposición multimetálica} con la capa completa de GEOCATMIN y las series anuales de precios de los metales (Banco Mundial). Definir cómo se mide la exposición: indicador por metal, número de yacimientos o proporción.
 \item \textbf{Procesar las coordenadas del módulo~100} de 2014--2025 y verificar su precisión. Elegir el conjunto de minas para los anillos: todas las minas y proyectos, o solo las unidades en producción según el MINEM.
 \item \textbf{Procesar el módulo~85} con los indicadores de la tabla~\ref{tab:emd85} y los índices por familia.
@@ -693,12 +775,14 @@ Distancia & Hogares & Conglomerados & Centros pobl. & Hogares & Conglomerados & 
 %==============================================================================
 \begin{thebibliography}{99}
 \bibitem[Abadie et~al.(2010)]{abadie2010} Abadie, A., Diamond, A. y Hainmueller, J. (2010). Synthetic control methods for comparative case studies: Estimating the effect of California's tobacco control program. \emph{Journal of the American Statistical Association}, 105(490), 493--505.
+\bibitem[Acharya et~al.(2016)]{acharya2016} Acharya, A., Blackwell, M. y Sen, M. (2016). Explaining causal findings without bias: Detecting and assessing direct effects. \emph{American Political Science Review}, 110(3), 512--529.
 \bibitem[Adão et~al.(2019)]{adao2019} Adão, R., Kolesár, M. y Morales, E. (2019). Shift-share designs: Theory and inference. \emph{Quarterly Journal of Economics}, 134(4), 1949--2010.
 \bibitem[Allcott y Keniston(2018)]{allcott2018} Allcott, H. y Keniston, D. (2018). Dutch disease or agglomeration? The local economic effects of natural resource booms in modern America. \emph{Review of Economic Studies}, 85(2), 695--731.
 \bibitem[Anderson(2008)]{anderson2008} Anderson, M. L. (2008). Multiple inference and gender differences in the effects of early intervention. \emph{Journal of the American Statistical Association}, 103(484), 1481--1495.
 \bibitem[Aragón y Rud(2013)]{aragon2013} Aragón, F. M. y Rud, J. P. (2013). Natural resources and local communities: Evidence from a Peruvian gold mine. \emph{American Economic Journal: Economic Policy}, 5(2), 1--25.
 \bibitem[Aragón y Rud(2016)]{aragon2016} Aragón, F. M. y Rud, J. P. (2016). Polluting industries: Evidence from mining in Ghana. \emph{Economic Journal}, 126(597), 1980--2011.
 \bibitem[Arkhangelsky et~al.(2021)]{arkhangelsky2021} Arkhangelsky, D., Athey, S., Hirshberg, D. A., Imbens, G. W. y Wager, S. (2021). Synthetic difference-in-differences. \emph{American Economic Review}, 111(12), 4088--4118.
+\bibitem[Becker(1968)]{becker1968} Becker, G. S. (1968). Crime and punishment: An economic approach. \emph{Journal of Political Economy}, 76(2), 169--217.
 \bibitem[Benjamini y Hochberg(1995)]{benjamini1995} Benjamini, Y. y Hochberg, Y. (1995). Controlling the false discovery rate: A practical and powerful approach to multiple testing. \emph{Journal of the Royal Statistical Society: Series B}, 57(1), 289--300.
 \bibitem[Bertrand et~al.(2004)]{bertrand2004} Bertrand, M., Duflo, E. y Mullainathan, S. (2004). How much should we trust differences-in-differences estimates? \emph{Quarterly Journal of Economics}, 119(1), 249--275.
 \bibitem[Borusyak et~al.(2022)]{borusyak2022} Borusyak, K., Hull, P. y Jaravel, X. (2022). Quasi-experimental shift-share research designs. \emph{Review of Economic Studies}, 89(1), 181--213.
@@ -709,6 +793,7 @@ Distancia & Hogares & Conglomerados & Centros pobl. & Hogares & Conglomerados & 
 \bibitem[Caselli y Michaels(2013)]{caselli2013} Caselli, F. y Michaels, G. (2013). Do oil windfalls improve living standards? Evidence from Brazil. \emph{American Economic Journal: Applied Economics}, 5(1), 208--238.
 \bibitem[Conley(1999)]{conley1999} Conley, T. G. (1999). GMM estimation with cross sectional dependence. \emph{Journal of Econometrics}, 92(1), 1--45.
 \bibitem[Corden y Neary(1982)]{corden1982} Corden, W. M. y Neary, J. P. (1982). Booming sector and de-industrialisation in a small open economy. \emph{Economic Journal}, 92(368), 825--848.
+\bibitem[Dal Bó y Dal Bó(2011)]{dalbo2011} Dal Bó, E. y Dal Bó, P. (2011). Workers, warriors, and criminals: Social conflict in general equilibrium. \emph{Journal of the European Economic Association}, 9(4), 646--677.
 \bibitem[de Chaisemartin y D'Haultfœuille(2020)]{dechaisemartin2020} de Chaisemartin, C. y D'Haultfœuille, X. (2020). Two-way fixed effects estimators with heterogeneous treatment effects. \emph{American Economic Review}, 110(9), 2964--2996.
 \bibitem[Dube y Vargas(2013)]{dube2013} Dube, O. y Vargas, J. F. (2013). Commodity price shocks and civil conflict: Evidence from Colombia. \emph{Review of Economic Studies}, 80(4), 1384--1421.
 \bibitem[Elbers et~al.(2003)]{elbers2003} Elbers, C., Lanjouw, J. O. y Lanjouw, P. (2003). Micro-level estimation of poverty and inequality. \emph{Econometrica}, 71(1), 355--364.

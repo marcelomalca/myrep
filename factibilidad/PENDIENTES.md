@@ -36,7 +36,7 @@ Rama de trabajo: `claude/libro-bases-datos`. Todo lo hecho está en `factibilida
   cobertura del inventario y la geografía (altura, lejanía, pobreza).
 
 ## Próximos pasos propuestos (esperan aprobación del usuario)
-1. Corregir el documento (sección de exposición endógena) y la clasificación.
+1. (Hecho en el documento) Parámetro = efecto de la exposición; marco teórico de mecanismos; orden de gravedad. Falta corregir la clasificación de la base con `FECHA`.
 2. Correr pruebas: (a) registros de oro vs otros metales en el tiempo frente
    al precio; (b) predictores de la exposición condicionando en departamento y
    franja; (c) tendencias previas (estudio de eventos); (d) sensibilidad con
